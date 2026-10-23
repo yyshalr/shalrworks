@@ -1,6 +1,13 @@
-# shalrworks / Photo Works
+# shalrworks / Selected Works
 
 一个以 Three.js 与 GSAP ScrollTrigger 构建的全屏 3D 作品展示页。滚动进度同时驱动双圈螺旋、彩带高光、六张竖幅卡片的入场与归位，以及两行大字的横向穿越。
+
+## 页面顺序
+
+1. `index.html`：首页与书法主视觉
+2. `video-works.html`：视频作品
+3. `photo-works.html`：平面设计作品与 3D 螺旋展示
+4. `contact.html`：联系页
 
 ## 本地运行
 
@@ -13,10 +20,14 @@ npm run dev
 
 ## 页面结构
 
-- `index.html`：首屏、作品阵列与无障碍弹窗内容
+- `index.html`：首页
+- `video-works.html`：视频作品与播放弹窗
+- `photo-works.html`：平面设计作品与无障碍弹窗
+- `contact.html`：联系页
 - `src/main.js`：Three.js 场景、GSAP 滚动时间轴、作品弹窗交互
 - `src/styles.css`：黑白灰视觉系统、桌面与手机排版、减少动态效果模式
-- `public/assets`：六张本地航拍裁切图、航拍循环片段与 General Sans 字体
+- `src/site.css` / `src/site.js`：首页、视频页、联系页及跨页交互
+- `public/assets`：书法矢量、六张本地航拍裁切图、四段视频预览与 General Sans 字体
 
 ## 替换作品
 

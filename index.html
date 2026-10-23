@@ -3,175 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="shalrworks：一组沿双圈螺旋展开的六件平面设计作品。"
-    />
-    <meta name="theme-color" content="#ffffff" />
-    <script>
-      document.documentElement.classList.add("js");
-    </script>
-    <title>shalrworks | Photo Works</title>
-    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="page-number" content="1" />
+    <meta name="description" content="SHALR 的作品主页。" />
+    <meta name="theme-color" content="#f5f6f5" />
+    <title>SHALR | 素枘生花</title>
+    <link rel="stylesheet" href="/src/site.css" />
   </head>
-  <body>
-    <header class="topbar">
-      <a class="wordmark" href="#top" aria-label="PHOTO WORKS，回到开头">
-        <span>PHOTO WORKS</span>
-      </a>
-      <a class="text-action" href="#all-work" aria-label="查看全部作品">
-        View All →
-      </a>
+  <body class="page-home">
+    <header class="home-header">
+      <h1 class="home-brand" aria-label="SHALR">
+        <a href="/">
+          <span data-reveal>S</span>
+          <span data-reveal>H</span>
+          <span data-reveal>A</span>
+          <span data-reveal>L</span>
+          <span data-reveal>R</span>
+        </a>
+      </h1>
+      <nav class="home-nav" aria-label="主导航">
+        <a href="/" aria-current="page" data-reveal>Home</a>
+        <a href="/video-works.html" data-reveal>Works</a>
+        <a href="/contact.html" data-reveal>Contact</a>
+      </nav>
     </header>
 
-    <main>
-      <section class="experience" id="top" aria-labelledby="hero-title">
-        <div class="stage">
-          <canvas
-            id="webgl"
-            aria-label="几条彩色丝带沿双圈螺旋滑动，六张竖幅作品从丝带中浮现并聚成两排三列。"
-          ></canvas>
-
-          <div class="hero-copy">
-            <h1 class="display-title" id="hero-title">
-              <span class="title-line title-line--a">或许你更喜欢</span>
-              <span class="title-line title-line--b">平面设计作品</span>
-            </h1>
-            <div class="hero-foot">
-              <p class="lead">
-                绿野档案是一组关于夏日、水面与漫游的影像。六件作品沿两圈螺旋浮现，最终收束成一张完整的坐标。
-              </p>
-            </div>
-          </div>
-
-          <div class="ending-page">
-            <div class="final-copy">
-              <span class="ending-label">PHOTO WORKS</span>
-              <h2 id="work-index">或许你更喜欢</h2>
-              <button class="ending-link" type="button" data-dialog-open>
-                View All →
-              </button>
-            </div>
-
-            <div class="final-grid" aria-label="六件影像作品">
-              <button class="work-card" type="button" data-work="0">
-                <img
-                  src="/assets/work-01.jpg"
-                  alt="绿叶与白色雕塑共同构成的入口"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-                <span class="work-card__caption">
-                  <strong>林荫入口</strong>
-                  <span>2026</span>
-                </span>
-              </button>
-              <button class="work-card" type="button" data-work="1">
-                <img
-                  src="/assets/work-02.jpg"
-                  alt="林间人群与深色回廊"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-                <span class="work-card__caption">
-                  <strong>回廊回声</strong>
-                  <span>2026</span>
-                </span>
-              </button>
-              <button class="work-card" type="button" data-work="2">
-                <img
-                  src="/assets/work-03.jpg"
-                  alt="树影之间延伸的白色步道"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-                <span class="work-card__caption">
-                  <strong>水面留白</strong>
-                  <span>2026</span>
-                </span>
-              </button>
-              <button class="work-card" type="button" data-work="3">
-                <img
-                  src="/assets/work-04.jpg"
-                  alt="白色长廊掠过深绿色的水面"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-                <span class="work-card__caption">
-                  <strong>长廊尽头</strong>
-                  <span>2026</span>
-                </span>
-              </button>
-              <button class="work-card" type="button" data-work="4">
-                <img
-                  src="/assets/work-05.jpg"
-                  alt="红色瓦片与水面反射交叠"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-                <span class="work-card__caption">
-                  <strong>红瓦倒影</strong>
-                  <span>2026</span>
-                </span>
-              </button>
-              <button class="work-card" type="button" data-work="5">
-                <img
-                  src="/assets/work-06.jpg"
-                  alt="松林与草地的开阔边界"
-                  width="1200"
-                  height="1600"
-                  loading="lazy"
-                />
-                <span class="work-card__caption">
-                  <strong>松林边界</strong>
-                  <span>2026</span>
-                </span>
-              </button>
-            </div>
-          </div>
-
-        </div>
-        <span class="all-work-anchor" id="all-work" aria-hidden="true"></span>
-      </section>
+    <main class="home-main">
+      <figure class="home-mark" data-reveal>
+        <img src="/assets/home-mark.svg" alt="素枘生花书法字标" />
+      </figure>
     </main>
 
-    <dialog class="work-dialog" id="work-dialog">
-      <div class="dialog-head">
-        <h2>PHOTO WORKS</h2>
-        <button class="dialog-close" type="button" data-dialog-close>
-          关闭
-        </button>
-      </div>
-      <div class="dialog-body">
-        <div class="dialog-list" role="tablist" aria-label="选择作品">
-          <button type="button" role="tab" data-dialog-work="0">林荫入口</button>
-          <button type="button" role="tab" data-dialog-work="1">回廊回声</button>
-          <button type="button" role="tab" data-dialog-work="2">水面留白</button>
-          <button type="button" role="tab" data-dialog-work="3">长廊尽头</button>
-          <button type="button" role="tab" data-dialog-work="4">红瓦倒影</button>
-          <button type="button" role="tab" data-dialog-work="5">松林边界</button>
-        </div>
-        <figure class="dialog-figure">
-          <img id="dialog-image" src="/assets/work-01.jpg" alt="" />
-          <figcaption>
-            <p class="dialog-title" id="dialog-title">林荫入口</p>
-            <p id="dialog-description"></p>
-          </figcaption>
-        </figure>
-      </div>
-    </dialog>
-
-    <noscript>
-      <p class="noscript-note">
-        页面已呈现完整的作品列表；三维滚动场景需要启用 JavaScript。
-      </p>
-    </noscript>
-
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/site.js"></script>
   </body>
 </html>

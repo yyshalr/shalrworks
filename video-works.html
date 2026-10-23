@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="page-number" content="2" />
+    <meta name="description" content="SHALR 的视频作品选集。" />
+    <meta name="theme-color" content="#f5f6f5" />
+    <title>Video Works | shalrworks</title>
+    <link rel="stylesheet" href="/src/site.css" />
+  </head>
+  <body class="page-video">
+    <header class="split-header">
+      <a class="section-mark" href="/">VIDEO WORKS</a>
+      <a class="view-all" href="/photo-works.html">View All →</a>
+    </header>
+
+    <main class="video-main">
+      <h1 class="video-title" data-reveal>你可能喜欢这些</h1>
+
+      <div class="video-grid" aria-label="视频作品">
+        <button
+          class="video-tile"
+          type="button"
+          data-reveal
+          data-video-src="/assets/flow-01.mp4"
+          data-video-title="Flow 01"
+          aria-label="播放视频 Flow 01"
+        >
+          <video
+            src="/assets/flow-01.mp4"
+            poster="/assets/work-01.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          ></video>
+          <span class="video-play" aria-hidden="true"></span>
+          <span class="video-caption">
+            <span>Flow</span>
+            <span>00:06</span>
+          </span>
+        </button>
+        <button
+          class="video-tile"
+          type="button"
+          data-reveal
+          data-video-src="/assets/flow-02.mp4"
+          data-video-title="Flow 02"
+          aria-label="播放视频 Flow 02"
+        >
+          <video
+            src="/assets/flow-02.mp4"
+            poster="/assets/work-02.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          ></video>
+          <span class="video-play" aria-hidden="true"></span>
+          <span class="video-caption">
+            <span>Flow</span>
+            <span>00:06</span>
+          </span>
+        </button>
+        <button
+          class="video-tile"
+          type="button"
+          data-reveal
+          data-video-src="/assets/flow-03.mp4"
+          data-video-title="Flow 03"
+          aria-label="播放视频 Flow 03"
+        >
+          <video
+            src="/assets/flow-03.mp4"
+            poster="/assets/work-03.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          ></video>
+          <span class="video-play" aria-hidden="true"></span>
+          <span class="video-caption">
+            <span>Flow</span>
+            <span>00:06</span>
+          </span>
+        </button>
+        <button
+          class="video-tile"
+          type="button"
+          data-reveal
+          data-video-src="/assets/flow-04.mp4"
+          data-video-title="Flow 04"
+          aria-label="播放视频 Flow 04"
+        >
+          <video
+            src="/assets/flow-04.mp4"
+            poster="/assets/work-04.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            aria-hidden="true"
+          ></video>
+          <span class="video-play" aria-hidden="true"></span>
+          <span class="video-caption">
+            <span>Flow</span>
+            <span>00:06</span>
+          </span>
+        </button>
+      </div>
+    </main>
+
+    <dialog class="video-dialog" data-video-dialog>
+      <div class="video-dialog-head">
+        <h2 data-video-heading>Flow</h2>
+        <button type="button" data-video-close>关闭</button>
+      </div>
+      <video controls playsinline data-video-player></video>
+    </dialog>
+
+    <script type="module" src="/src/site.js"></script>
+  </body>
+</html>
