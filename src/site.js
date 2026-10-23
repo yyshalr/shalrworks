@@ -1,4 +1,7 @@
 import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const reduceMotion = window.matchMedia(
   "(prefers-reduced-motion: reduce)",
@@ -17,7 +20,11 @@ if (reduceMotion) {
 }
 
 function animatePage() {
-  if (document.body.classList.contains("page-home")) {
+  const home = document.querySelector(".page-home");
+  const video = document.querySelector(".page-video");
+  const contact = document.querySelector(".page-contact");
+
+  if (home) {
     gsap
       .timeline({ defaults: { ease: "expo.out" } })
       .from(".home-brand span", {
@@ -36,12 +43,18 @@ function animatePage() {
         { scale: 0.96, autoAlpha: 0, duration: 1.1 },
         0.25,
       );
-    return;
   }
 
-  if (document.body.classList.contains("page-video")) {
+  if (video) {
     gsap
-      .timeline({ defaults: { ease: "expo.out" } })
+      .timeline({
+        defaults: { ease: "expo.out" },
+        scrollTrigger: {
+          trigger: video,
+          start: "top 78%",
+          once: true,
+        },
+      })
       .from(".split-header > *", {
         y: -10,
         autoAlpha: 0,
@@ -73,10 +86,9 @@ function animatePage() {
         },
         0.42,
       );
-    return;
   }
 
-  if (document.body.classList.contains("page-contact")) {
+  if (contact) {
     const intro = document.querySelectorAll(
       ".contact-intro > *, .contact-details .detail-row, .contact-footer",
     );
@@ -86,6 +98,11 @@ function animatePage() {
       duration: 0.85,
       ease: "expo.out",
       stagger: 0.07,
+      scrollTrigger: {
+        trigger: contact,
+        start: "top 82%",
+        once: true,
+      },
     });
   }
 }
