@@ -1,6 +1,7 @@
 import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { basename, dirname, join, relative } from "node:path";
+import ffprobeStatic from "ffprobe-static";
 import { projectMediaPath } from "./project-media.js";
 import { formatDuration } from "../src/video-preview.js";
 
@@ -14,7 +15,7 @@ export function escapeHtml(value) {
 }
 
 export function mediaInfo(path) {
-  const info = JSON.parse(execFileSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:format=duration", "-of", "json", path], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  const info = JSON.parse(execFileSync(ffprobeStatic.path, ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:format=duration", "-of", "json", path], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   const stream = info.streams?.[0];
   if (!stream?.width || !stream.height) throw new Error(`素材无法读取：${path}`);
   return { width: stream.width, height: stream.height, seconds: Number(info.format?.duration) };
