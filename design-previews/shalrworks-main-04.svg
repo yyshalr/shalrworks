@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2b2b2b;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #dedfdf;
+        stroke-width: 2px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+        font-size: 27.14px;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        isolation: isolate;
+      }
+
+      .cls-3, .cls-4, .cls-6 {
+        font-family: SourceHanSansSC-Regular-GBpc-EUC-H, 'Source Han Sans SC';
+      }
+
+      .cls-4 {
+        fill: #8e8e8e;
+      }
+
+      .cls-4, .cls-9 {
+        font-size: 22px;
+      }
+
+      .cls-5 {
+        fill: #aaa;
+        font-family: Inter-Regular, Inter;
+        font-size: 18px;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        fill: #f7f7f6;
+      }
+
+      .cls-6 {
+        font-size: 62px;
+      }
+
+      .cls-6, .cls-7 {
+        fill: #17191b;
+      }
+
+      .cls-7 {
+        font-family: Inter-SemiBold, Inter;
+        font-size: 18.86px;
+        font-weight: 600;
+        letter-spacing: .09em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-8 {
+        fill: #666b70;
+        font-size: 19px;
+      }
+
+      .cls-8, .cls-9 {
+        font-family: Inter-Medium, Inter;
+        font-weight: 500;
+      }
+
+      .cls-13 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-14 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-15 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-16 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-17 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-9 {
+        fill: #606060;
+      }
+
+      .cls-18 {
+        letter-spacing: .02em;
+      }
+
+      .cls-19 {
+        letter-spacing: .05em;
+      }
+
+      .cls-20 {
+        letter-spacing: .05em;
+      }
+    </style>
+  </defs>
+  <rect class="cls-11" width="1920" height="1080"/>
+  <text class="cls-8" transform="translate(150 130)"><tspan class="cls-19" x="0" y="0">CON</tspan><tspan class="cls-17" x="45.72" y="0">T</tspan><tspan class="cls-18" x="57.43" y="0">A</tspan><tspan class="cls-20" x="71.07" y="0">CT</tspan></text>
+  <text class="cls-6" transform="translate(150 220)"><tspan x="0" y="0">让我们为未来</tspan></text>
+  <text class="cls-6" transform="translate(150 295)"><tspan x="0" y="0">添砖ja</tspan><tspan class="cls-13" x="175.96" y="0">v</tspan><tspan x="206.89" y="0">a~</tspan></text>
+  <text class="cls-4" transform="translate(152 395.14)"><tspan x="0" y="0">如果你想合作</tspan><tspan x="0" y="34.4">或是一起做点事</tspan><tspan x="0" y="68.8">或者只是来打个招呼</tspan><tspan x="0" y="103.2">欢迎你的联系</tspan></text>
+  <path class="cls-1" d="M181,534.14h173c17.12,0,31,13.88,31,31h0c0,17.12-13.88,31-31,31h-173c-17.12,0-31-13.88-31-31h0c0-17.12,13.88-31,31-31Z"/>
+  <text class="cls-3" transform="translate(176.32 575.43)"><tspan x="0" y="0">发送邮件 →</tspan></text>
+  <text class="cls-5" transform="translate(150 701.68)"><tspan x="0" y="0">Email</tspan></text>
+  <text class="cls-9" transform="translate(150 736.68)"><tspan class="cls-16" x="0" y="0">w</tspan><tspan x="17.78" y="0">q1</tspan><tspan class="cls-12" x="41.76" y="0">7</tspan><tspan x="53.21" y="0">4</tspan><tspan class="cls-15" x="67.6" y="0">7</tspan><tspan class="cls-10" x="79.96" y="0">316431@16</tspan><tspan class="cls-14" x="203.15" y="0">3</tspan><tspan x="216.83" y="0">.com</tspan></text>
+  <line class="cls-2" x1="150" y1="810" x2="520.02" y2="810"/>
+  <line class="cls-2" x1="150" y1="326.51" x2="484.2" y2="326.51"/>
+  <line class="cls-2" x1="150" y1="658.96" x2="416.69" y2="658.96"/>
+  <text class="cls-7" transform="translate(150 871) scale(1.03 1)"><tspan x="0" y="0">S H A L R</tspan></text>
+</svg>

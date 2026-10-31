@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 921 969.71">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #17191b;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #dedfdf;
+      }
+
+      .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17 {
+        font-family: SourceHanSansSC-Regular-GBpc-EUC-H, 'Source Han Sans SC';
+      }
+
+      .cls-7, .cls-8, .cls-9, .cls-10, .cls-18, .cls-19, .cls-20, .cls-21, .cls-15, .cls-22, .cls-23, .cls-16, .cls-17 {
+        isolation: isolate;
+      }
+
+      .cls-7, .cls-8, .cls-10, .cls-11, .cls-23, .cls-16, .cls-17 {
+        font-size: 12px;
+      }
+
+      .cls-7, .cls-9, .cls-12, .cls-13, .cls-14, .cls-23, .cls-24 {
+        fill: #777a7d;
+      }
+
+      .cls-8, .cls-11 {
+        fill: #414447;
+      }
+
+      .cls-9, .cls-13 {
+        font-size: 11.5px;
+      }
+
+      .cls-3 {
+        stroke: #6c6f73;
+      }
+
+      .cls-3, .cls-4 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-10, .cls-19, .cls-20, .cls-21, .cls-22 {
+        fill: #17191b;
+      }
+
+      .cls-4 {
+        stroke: #65686b;
+      }
+
+      .cls-19 {
+        letter-spacing: .21em;
+      }
+
+      .cls-19, .cls-20 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+
+      .cls-19, .cls-15 {
+        font-size: 14px;
+      }
+
+      .cls-20 {
+        font-size: 18px;
+        letter-spacing: .19em;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+
+      .cls-12, .cls-26 {
+        font-size: 15px;
+      }
+
+      .cls-14 {
+        font-size: 10px;
+      }
+
+      .cls-21 {
+        font-family: PingFangSC-Medium-GBpc-EUC-H, 'PingFang SC';
+        font-size: 37px;
+        font-weight: 500;
+      }
+
+      .cls-15, .cls-26, .cls-27 {
+        fill: #2b2b2b;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        stroke-width: .5px;
+      }
+
+      .cls-5, .cls-6 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-22 {
+        font-family: PingFangSC-Semibold-GBpc-EUC-H, 'PingFang SC';
+        font-size: 21px;
+        font-weight: 600;
+      }
+
+      .cls-29 {
+        letter-spacing: -.44em;
+      }
+
+      .cls-30 {
+        letter-spacing: -.44em;
+      }
+
+      .cls-31 {
+        letter-spacing: -.5em;
+      }
+
+      .cls-32 {
+        letter-spacing: -.51em;
+      }
+
+      .cls-33 {
+        letter-spacing: -.51em;
+      }
+
+      .cls-34 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-35 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-23 {
+        font-family: ArialMT, Arial;
+      }
+
+      .cls-36 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-26, .cls-27 {
+        font-family: SourceHanSansSC-Normal-GBpc-EUC-H, 'Source Han Sans SC';
+      }
+
+      .cls-37 {
+        letter-spacing: 0em;
+      }
+
+      .cls-27 {
+        font-size: 14.64px;
+      }
+
+      .cls-38 {
+        letter-spacing: 0em;
+      }
+
+      .cls-39 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-40 {
+        letter-spacing: 0em;
+      }
+
+      .cls-16 {
+        fill: #65686b;
+      }
+
+      .cls-17 {
+        fill: #6c6f73;
+      }
+
+      .cls-41 {
+        letter-spacing: .01em;
+      }
+
+      .cls-42 {
+        letter-spacing: .01em;
+      }
+    </style>
+  </defs>
+  <g id="header">
+    <text class="cls-20" transform="translate(64.02 61) scale(1.01 1)"><tspan x="0" y="0">SHALR</tspan></text>
+    <text class="cls-16" transform="translate(654.43 60) scale(1.01 1)"><tspan x="0" y="0">主页</tspan></text>
+    <text class="cls-10" transform="translate(714.52 60) scale(1.01 1)"><tspan x="0" y="0">视频</tspan></text>
+    <text class="cls-16" transform="translate(774.61 60) scale(1.01 1)"><tspan x="0" y="0">美术</tspan></text>
+    <text class="cls-16" transform="translate(834.7 60) scale(1.01 1)"><tspan x="0" y="0">联系</tspan></text>
+    <line class="cls-1" x1="714.57" y1="68.74" x2="738.88" y2="68.74"/>
+    <line class="cls-2" x1="62" y1="97" x2="859" y2="97"/>
+  </g>
+  <g id="back-navigation">
+    <path class="cls-3" d="M72.66,85.72h-10M62.66,85.72l4-3M62.66,85.72l4,3"/>
+    <text class="cls-17" transform="translate(81.66 89.72)"><tspan x="0" y="0">返回视频作品</tspan></text>
+  </g>
+  <text class="cls-7" transform="translate(62.66 189.95)"><tspan x="0" y="0">动态影像</tspan></text>
+  <text class="cls-7" transform="translate(125.87 189.95)"><tspan x="0" y="0">00:05</tspan></text>
+  <rect class="cls-6" x="62" y="208.15" width="574.37" height="310.6" rx="5.77" ry="5.77"/>
+  <g class="cls-18">
+    <text class="cls-14" transform="translate(727.45 219.94)"><tspan x="0" y="0">ABOUT THE FILM</tspan></text>
+  </g>
+  <text class="cls-21" transform="translate(62 166.54)"><tspan x="0" y="0">爱丽丝|待机中</tspan></text>
+  <text class="cls-9" transform="translate(64.15 540.05)"><tspan x="0" y="0">蓝青与奶油白形成冷暖层</tspan><tspan class="cls-35" x="126.5" y="0">次</tspan><tspan class="cls-29" x="137.26" y="0">，</tspan><tspan x="143.75" y="0">深色发丝收住画面重</tspan><tspan class="cls-41" x="247.25" y="0">心</tspan><tspan class="cls-33" x="258.88" y="0">。</tspan><tspan x="0" y="21.8">辅助图形为本体局部裁</tspan><tspan class="cls-35" x="115" y="21.8">切</tspan><tspan class="cls-29" x="125.76" y="21.8">，</tspan><tspan x="132.25" y="21.8">色板由抽帧提取</tspan><tspan class="cls-31" x="212.75" y="21.8">；</tspan><tspan x="218.5" y="21.8">本项目文案与分类均为测试资</tspan><tspan class="cls-41" x="368" y="21.8">料</tspan><tspan class="cls-33" x="379.63" y="21.8">。</tspan></text>
+  <line class="cls-2" x1="677.06" y1="344.41" x2="755.22" y2="344.41"/>
+  <line class="cls-2" x1="677.06" y1="228.04" x2="807.5" y2="228.04"/>
+  <g class="cls-18">
+    <text class="cls-12" transform="translate(676.47 369.14)"><tspan x="0" y="0">类别</tspan><tspan x="0" y="62.2">软件</tspan><tspan x="0" y="124.39">音频</tspan></text>
+  </g>
+  <g class="cls-18">
+    <text class="cls-26" transform="translate(676.5 392.7)"><tspan x="0" y="0">动态影像</tspan></text>
+  </g>
+  <g class="cls-18">
+    <text class="cls-27" transform="translate(676.5 450.21)"><tspan x="0" y="0">D</tspan><tspan class="cls-36" x="10" y="0">a</tspan><tspan x="17.92" y="0">Vinci </tspan><tspan class="cls-39" x="53.64" y="0">R</tspan><tspan class="cls-28" x="62.66" y="0">esol</tspan><tspan class="cls-38" x="90.38" y="0">v</tspan><tspan class="cls-28" x="97.8" y="0">e</tspan></text>
+  </g>
+  <g class="cls-18">
+    <text class="cls-27" transform="translate(676.5 513.79)"><tspan x="0" y="0">Multiply Sound</tspan></text>
+  </g>
+  <g id="stills-heading">
+    <text class="cls-22" transform="translate(62 607.77)"><tspan x="0" y="0">镜头片段</tspan></text>
+  </g>
+  <text class="cls-23" transform="translate(63 786.55)"><tspan x="0" y="0">01</tspan></text>
+  <text class="cls-23" transform="translate(334 786.55)"><tspan x="0" y="0">02</tspan></text>
+  <text class="cls-23" transform="translate(602 786.55)"><tspan x="0" y="0">03</tspan></text>
+  <g id="project-navigation">
+    <line class="cls-2" x1="65" y1="819.26" x2="857" y2="819.26"/>
+    <path class="cls-4" d="M77,838.79h-10M67,838.79l4-3M67,838.79l4,3"/>
+    <g class="cls-18">
+      <text class="cls-11" transform="translate(87 843.72)"><tspan x="0" y="0">上一个作品</tspan></text>
+    </g>
+    <g class="cls-18">
+      <text class="cls-11" transform="translate(437.55 844.48)"><tspan x="0" y="0">全部视频</tspan></text>
+    </g>
+    <text class="cls-8" transform="translate(776.09 843.72)"><tspan x="0" y="0">下一个作品</tspan></text>
+    <path class="cls-4" d="M844,838.79h10M854,838.79l-4-3M854,838.79l-4,3"/>
+    <line class="cls-2" x1="65" y1="859.18" x2="857" y2="859.18"/>
+  </g>
+  <g id="footer">
+    <text class="cls-19" transform="translate(62 920.44)"><tspan x="0" y="0">SHALR</tspan></text>
+  </g>
+  <path class="cls-24" d="M310.33,624.46c4.78,0,8.67,3.89,8.67,8.67v125.75c0,4.78-3.89,8.67-8.67,8.67H71.73c-4.78,0-8.67-3.89-8.67-8.67v-125.75c0-4.78,3.89-8.67,8.67-8.67h238.59ZM310.33,623.46H71.73c-5.34,0-9.67,4.33-9.67,9.67v125.75c0,5.34,4.33,9.67,9.67,9.67h238.59c5.34,0,9.67-4.33,9.67-9.67v-125.75c0-5.34-4.33-9.67-9.67-9.67h0Z"/>
+  <path class="cls-24" d="M581.8,624.46c4.78,0,8.67,3.89,8.67,8.67v125.75c0,4.78-3.89,8.67-8.67,8.67h-238.59c-4.78,0-8.67-3.89-8.67-8.67v-125.75c0-4.78,3.89-8.67,8.67-8.67h238.59ZM581.8,623.46h-238.59c-5.34,0-9.67,4.33-9.67,9.67v125.75c0,5.34,4.33,9.67,9.67,9.67h238.59c5.34,0,9.67-4.33,9.67-9.67v-125.75c0-5.34-4.33-9.67-9.67-9.67h0Z"/>
+  <path class="cls-24" d="M849.8,624.46c4.78,0,8.67,3.89,8.67,8.67v125.75c0,4.78-3.89,8.67-8.67,8.67h-238.59c-4.78,0-8.67-3.89-8.67-8.67v-125.75c0-4.78,3.89-8.67,8.67-8.67h238.59ZM849.8,623.46h-238.59c-5.34,0-9.67,4.33-9.67,9.67v125.75c0,5.34,4.33,9.67,9.67,9.67h238.59c5.34,0,9.67-4.33,9.67-9.67v-125.75c0-5.34-4.33-9.67-9.67-9.67h0Z"/>
+  <text class="cls-14" transform="translate(62 127.22)"><tspan x="0" y="0">VIDEO </tspan><tspan class="cls-37" x="31.11" y="0">W</tspan><tspan x="39.82" y="0">OR</tspan><tspan class="cls-40" x="53.59" y="0">K</tspan><tspan class="cls-25" x="59.95" y="0" xml:space="preserve">S  / 2026</tspan></text>
+  <line class="cls-5" x1="62" y1="617.77" x2="203.71" y2="617.77"/>
+  <g class="cls-18">
+    <text class="cls-15" transform="translate(677.95 220.08)"><tspan x="0" y="0">02 / 08</tspan></text>
+  </g>
+  <text class="cls-13" transform="translate(678.47 248.28)"><tspan x="0" y="0">放学后的教</tspan><tspan class="cls-34" x="57.5" y="0">室</tspan><tspan class="cls-30" x="68.26" y="0">，</tspan><tspan x="74.75" y="0">蓝眼少女趴在课桌上</tspan><tspan x="0" y="21.8">发</tspan><tspan class="cls-34" x="11.5" y="21.8">呆</tspan><tspan class="cls-30" x="22.26" y="21.8">，</tspan><tspan x="28.75" y="21.8">手边那台旧旧的小电视机器人</tspan><tspan x="0" y="43.6">正眨着黄</tspan><tspan class="cls-42" x="46" y="43.6">灯</tspan><tspan class="cls-32" x="57.63" y="43.6">。</tspan><tspan x="0" y="65.4">一段安静的待机循</tspan><tspan class="cls-34" x="92" y="65.4">环</tspan><tspan class="cls-30" x="102.76" y="65.4">，</tspan><tspan x="109.25" y="65.4">适合留在屏幕</tspan><tspan x="0" y="87.2">角落陪你工</tspan><tspan class="cls-42" x="57.5" y="87.2">作</tspan><tspan class="cls-32" x="69.13" y="87.2">。</tspan></text>
+</svg>

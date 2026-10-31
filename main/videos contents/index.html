@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SHALR 的视频作品目录，浏览动画视频、剧情短片与实验短片。" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>视频作品 | shalrworks</title>
+    <link rel="stylesheet" href="/src/foundation.css" />
+    <link rel="stylesheet" href="/src/images.css" />
+    <link rel="stylesheet" href="/src/videos.css" />
+  </head>
+  <body class="images-page videos-page">
+    <div class="images-shell">
+      <header class="images-header">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+        <nav class="images-nav" aria-label="主导航">
+          <a href="/">主页</a>
+          <a href="/videos/" aria-current="page">视频</a>
+          <a href="/images/">美术</a>
+          <a href="/#contact">联系</a>
+        </nav>
+      </header>
+
+      <main>
+        <div class="images-title">
+          <h1>视频作品</h1>
+          <p>VIDEO / SELECTED WORKS</p>
+        </div>
+        <div class="images-toolbar">
+          <div class="images-filters" role="group" aria-label="作品分类" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">全部</button>
+            <button type="button" data-filter="animation" aria-pressed="false">动画视频</button>
+            <button type="button" data-filter="story" aria-pressed="false">剧情短片</button>
+            <button type="button" data-filter="experimental" aria-pressed="false">实验短片</button>
+          </div>
+          <p class="images-count" role="status" aria-live="polite" aria-atomic="true"><!-- video-count --></p>
+        </div>
+
+        <div id="videos-masonry" aria-label="视频作品列表" hidden></div>
+        <div class="images-grid" aria-label="视频作品列表">
+          <!-- video-works -->
+        </div>
+        <p class="images-empty" hidden>别急嘛,先看看别的</p>
+
+        <nav class="images-pagination" aria-label="作品分页">
+          <a href="/videos/" aria-current="page" aria-label="第 1 页">01</a>
+        </nav>
+      </main>
+
+      <footer class="images-footer">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+        <span>© 2026</span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/videos.js"></script>
+  </body>
+</html>

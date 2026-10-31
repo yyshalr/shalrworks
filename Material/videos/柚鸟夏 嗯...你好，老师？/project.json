@@ -1,0 +1,22 @@
+{
+  "type": "video",
+  "id": "yutori-natsu-um-hello-sensei",
+  "uploadedAt": "2026-10-30T14:02:10.370Z",
+  "title": "柚鸟夏 嗯...你好，老师？",
+  "description": "泡芙店玻璃柜前，粉发少女探出身子盯着那杯草莓芭菲，犹豫着要不要开口叫老师。一段日常系短循环，把放学后的那点小纠结留下来。",
+  "category": "剧情短片",
+  "year": 2026,
+  "creator": "shalrworks",
+  "software": "Live2D Cubism",
+  "audio": "无（循环壁纸静音）",
+  "assets": {
+    "video": "/assets/generated-videos/yutori-natsu-um-hello-sensei/video.mp4",
+    "cover": "/assets/generated-videos/yutori-natsu-um-hello-sensei/cover.jpg",
+    "stills": [
+      "/assets/generated-videos/yutori-natsu-um-hello-sensei/still-1.jpg",
+      "/assets/generated-videos/yutori-natsu-um-hello-sensei/still-2.jpg",
+      "/assets/generated-videos/yutori-natsu-um-hello-sensei/still-3.jpg"
+    ]
+  },
+  "summary": "将放学后的犹豫收在玻璃柜前的一小段日常里，草莓芭菲与探身张望成为画面的重心。\n短循环保留那句问候尚未说出口的停顿。"
+}

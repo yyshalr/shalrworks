@@ -1,0 +1,22 @@
+{
+  "type": "video",
+  "id": "alice-idle",
+  "uploadedAt": "2026-10-30T14:02:10.370Z",
+  "title": "爱丽丝|待机中",
+  "description": "放学后的教室，蓝眼少女趴在课桌上发呆，手边那台旧旧的小电视机器人正眨着黄灯。一段安静的待机循环，适合留在屏幕角落陪你工作。",
+  "category": "动画视频",
+  "year": 2026,
+  "creator": "shalrworks",
+  "software": "Live2D Cubism",
+  "audio": "无（循环壁纸静音）",
+  "assets": {
+    "video": "/assets/generated-videos/alice-idle/video.mp4",
+    "cover": "/assets/generated-videos/alice-idle/cover.jpg",
+    "stills": [
+      "/assets/generated-videos/alice-idle/still-1.jpg",
+      "/assets/generated-videos/alice-idle/still-2.jpg",
+      "/assets/generated-videos/alice-idle/still-3.jpg"
+    ]
+  },
+  "summary": "以教室里的短暂发呆为中心，让少女与小电视机器人的细微动态留住安静的课后时光。\n循环画面适合放在桌面一角，为工作留一点轻松的陪伴。"
+}

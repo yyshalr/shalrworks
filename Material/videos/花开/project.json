@@ -1,0 +1,22 @@
+{
+  "type": "video",
+  "id": "blooming",
+  "uploadedAt": "2026-10-30T14:02:10.370Z",
+  "title": "花开",
+  "description": "夏日草原，银发猫耳少女戴着花环跪在风车旁。积云慢慢推开，花瓣在光里飘。一段清新的壁纸向循环，把整个下午的风都装进来。",
+  "category": "实验短片",
+  "year": 2026,
+  "creator": "shalrworks",
+  "software": "After Effects",
+  "audio": "无（循环壁纸静音）",
+  "assets": {
+    "video": "/assets/generated-videos/blooming/video.mp4",
+    "cover": "/assets/generated-videos/blooming/cover.jpg",
+    "stills": [
+      "/assets/generated-videos/blooming/still-1.jpg",
+      "/assets/generated-videos/blooming/still-2.jpg",
+      "/assets/generated-videos/blooming/still-3.jpg"
+    ]
+  },
+  "summary": "以草原、花环和风车铺开夏日景象，云与花瓣的缓慢变化延续画面的呼吸。\n将午后的风收进短循环，让桌面保持清新而舒缓的节奏。"
+}

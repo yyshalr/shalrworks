@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "art-test-snowfall-chan",
+  "uploadedAt": "2026-10-30T14:25:10.666Z",
+  "title": "美术测试－落雪ちゃん",
+  "description": "草莓、奶油与丝带围绕银发角色展开，测试粉彩主题的图片展示。\n由视频抽帧生成，仅作美术引用逻辑测试。",
+  "mood": "柔粉与紫灰交织成轻软的甜点空间，鲜红草莓提供醒目的色彩落点。\n\n辅助图形为本体局部裁切，色板由抽帧提取；本项目文案与分类均为测试资料。",
+  "category": "画册",
+  "year": 2026,
+  "creator": "SHALR（入库测试）",
+  "assets": {
+    "image": "/assets/generated-images/art-test-snowfall-chan/image.jpg",
+    "graphic": "/assets/generated-images/art-test-snowfall-chan/graphic.jpg",
+    "palette": "/assets/generated-images/art-test-snowfall-chan/palette.png"
+  }
+}

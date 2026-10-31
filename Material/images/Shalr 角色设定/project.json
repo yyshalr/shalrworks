@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "shalr-oc-sheet",
+  "uploadedAt": "2026-10-31T00:21:41.000Z",
+  "title": "Shalr 角色设定",
+  "description": "Shalr 完整角色设定页：表情差分、全身三视图、发饰项链与服装细节、配色方案，以及四个生活片段插画。",
+  "mood": "喜欢漂亮的风景，好吃的甜点，有趣的作品，还有——和你一起的时间。\n\n轻松、舒服、喜欢的样子，就是最好的。\n\n辅助图形取自 Details 细节区，色板由整页配色提取。",
+  "category": "画册",
+  "year": 2026,
+  "creator": "SHALR",
+  "assets": {
+    "image": "/assets/generated-images/shalr-oc-sheet/image.png",
+    "graphic": "/assets/generated-images/shalr-oc-sheet/graphic.png",
+    "palette": "/assets/generated-images/shalr-oc-sheet/palette.png"
+  }
+}

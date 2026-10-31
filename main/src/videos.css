@@ -1,0 +1,114 @@
+.videos-page {
+  --video-play-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 5 19 12 8 19Z'/%3E%3C/svg%3E");
+  --video-overlay: rgb(0 0 0 / 72%);
+}
+
+.videos-page .images-shell {
+  width: min(86.3815%, 1200px);
+}
+
+.videos-page .images-header {
+  min-height: 108px;
+}
+
+.videos-page .images-title {
+  margin-top: 25px;
+}
+
+.videos-page .images-toolbar {
+  margin-bottom: 26px;
+}
+
+.videos-page .images-grid {
+  gap: 40px 2.9027%;
+}
+
+#videos-masonry .masonry__media::after,
+.video-work__play {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 36px;
+  background: var(--video-play-icon) center / contain no-repeat;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 6px #00000099);
+  transform: translate(-50%, -50%);
+}
+
+#videos-masonry .masonry__media::after {
+  content: "";
+}
+
+.videos-page .image-work__cover {
+  position: relative;
+  aspect-ratio: 426.5 / 248;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+}
+
+.videos-page .image-work__cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms var(--ease-out);
+}
+
+.video-work__duration {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 3px 6px;
+  background: var(--video-overlay);
+  color: var(--inverse);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.videos-page .image-work h2 {
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: -0.6px;
+}
+
+.videos-page .image-work p {
+  font-size: 15px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .videos-page .image-work__preview:hover img,
+  .videos-page .image-work__preview:focus-visible img {
+    transform: scale(1.035);
+  }
+}
+
+@media (max-width: 600px) {
+  .videos-page .images-shell {
+    width: calc(100% - 40px);
+  }
+
+  .videos-page .images-header {
+    min-height: 84px;
+  }
+
+  .videos-page .images-title {
+    margin-top: 32px;
+  }
+
+  .videos-page .images-filters {
+    flex-wrap: wrap;
+    gap: 0 20px;
+  }
+
+  .videos-page .images-grid {
+    row-gap: 36px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .videos-page .image-work__cover img {
+    transition: none;
+  }
+}

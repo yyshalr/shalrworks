@@ -1,0 +1,22 @@
+{
+  "type": "video",
+  "id": "snowfall-chan",
+  "uploadedAt": "2026-10-30T13:34:34.086Z",
+  "title": "落雪ちゃん",
+  "description": "粉雪飘落的午后，银发少女被草莓奶油蛋糕、蝴蝶结与彩糖罐包围着静静坐着。一段适合做桌面壁纸的循环氛围短片，用粉彩柔光和缓缓飘动的丝带捕捉冬日甜意。",
+  "category": "实验短片",
+  "year": 2026,
+  "creator": "shalrworks",
+  "software": "After Effects",
+  "audio": "无（循环壁纸静音）",
+  "assets": {
+    "video": "/assets/generated-videos/snowfall-chan/video.mp4",
+    "cover": "/assets/generated-videos/snowfall-chan/cover.jpg",
+    "stills": [
+      "/assets/generated-videos/snowfall-chan/still-1.jpg",
+      "/assets/generated-videos/snowfall-chan/still-2.jpg",
+      "/assets/generated-videos/snowfall-chan/still-3.jpg"
+    ]
+  },
+  "summary": "以粉彩柔光连接飘雪、蛋糕与丝带，在缓慢的循环中保留冬日甜意。\n少女的静坐与周围细小的动态形成对照，适合安静停留的桌面场景。"
+}

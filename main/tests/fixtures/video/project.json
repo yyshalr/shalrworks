@@ -1,0 +1,21 @@
+{
+  "type": "video",
+  "id": "fixture-video",
+  "title": "视频测试夹具",
+  "description": "用于生成器与许可导入测试的独立夹具。",
+  "summary": "独立的生成器测试总结。",
+  "uploadedAt": "2026-10-30T12:00:00Z",
+  "category": "动画视频",
+  "year": 2026,
+  "software": "FFmpeg",
+  "audio": "无（测试素材静音）",
+  "assets": {
+    "video": "「本体」fixture.mp4",
+    "cover": "「封面」fixture.png",
+    "stills": [
+      "「导出帧」fixture-1.png",
+      "「导出帧」fixture-2.png",
+      "「导出帧」fixture-3.png"
+    ]
+  }
+}

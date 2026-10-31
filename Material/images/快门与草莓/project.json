@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "shutter-strawberry",
+  "uploadedAt": "2026-10-31T00:21:41.000Z",
+  "title": "快门与草莓",
+  "description": "卷发少女举起复古相机，对镜头比了个眨眼。手边是一杯印着兔子的草莓饮，樱花瓣落在肩头。",
+  "mood": "暖棕发与薄荷绿裙装，粉白樱花点缀发间。\n\n快门按下的瞬间，连风都轻了下来。\n\n辅助图形取自草莓饮杯，色板由暖阳与花影提取。",
+  "category": "概念",
+  "year": 2026,
+  "creator": "SHALR",
+  "assets": {
+    "image": "/assets/generated-images/shutter-strawberry/image.jpg",
+    "graphic": "/assets/generated-images/shutter-strawberry/graphic.png",
+    "palette": "/assets/generated-images/shutter-strawberry/palette.png"
+  }
+}

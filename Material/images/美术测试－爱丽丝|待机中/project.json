@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "art-test-alice-idle",
+  "uploadedAt": "2026-10-30T14:25:10.666Z",
+  "title": "美术测试－爱丽丝|待机中",
+  "description": "冷色发丝与暖色晨光相遇，桌边的小机器人留下安静的陪伴。\n由视频抽帧生成，仅作美术引用逻辑测试。",
+  "mood": "蓝青与奶油白形成冷暖层次，深色发丝收住画面重心。\n\n辅助图形为本体局部裁切，色板由抽帧提取；本项目文案与分类均为测试资料。",
+  "category": "海报",
+  "year": 2026,
+  "creator": "SHALR（入库测试）",
+  "assets": {
+    "image": "/assets/generated-images/art-test-alice-idle/image.jpg",
+    "graphic": "/assets/generated-images/art-test-alice-idle/graphic.jpg",
+    "palette": "/assets/generated-images/art-test-alice-idle/palette.png"
+  }
+}

@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 921 1348.33">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #17191b;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #dedfdf;
+      }
+
+      .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16 {
+        font-family: SourceHanSansSC-Regular-GBpc-EUC-H, 'Source Han Sans SC';
+      }
+
+      .cls-5, .cls-7, .cls-17, .cls-8, .cls-10, .cls-13, .cls-15, .cls-16 {
+        font-size: 12px;
+      }
+
+      .cls-5, .cls-18, .cls-17, .cls-9, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-11, .cls-24, .cls-13, .cls-14, .cls-15, .cls-16 {
+        isolation: isolate;
+      }
+
+      .cls-5, .cls-8 {
+        fill: #414447;
+      }
+
+      .cls-6 {
+        font-size: 16px;
+      }
+
+      .cls-6, .cls-7, .cls-18, .cls-17, .cls-9, .cls-20, .cls-21, .cls-25, .cls-23, .cls-24 {
+        fill: #17191b;
+      }
+
+      .cls-18 {
+        font-size: 40px;
+      }
+
+      .cls-18, .cls-24 {
+        font-family: PingFangHK-Semibold-B5pc-H, 'PingFang HK';
+        font-weight: 600;
+      }
+
+      .cls-3 {
+        stroke: #6c6f73;
+      }
+
+      .cls-3, .cls-4 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-17, .cls-22, .cls-23 {
+        font-family: ArialMT, Arial;
+      }
+
+      .cls-4 {
+        stroke: #65686b;
+      }
+
+      .cls-9, .cls-20, .cls-23 {
+        font-size: 14px;
+      }
+
+      .cls-10, .cls-13 {
+        fill: #65686b;
+      }
+
+      .cls-20 {
+        letter-spacing: .21em;
+      }
+
+      .cls-20, .cls-21 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+
+      .cls-21 {
+        font-size: 18px;
+        letter-spacing: .19em;
+      }
+
+      .cls-22, .cls-11 {
+        font-size: 11px;
+      }
+
+      .cls-22, .cls-14 {
+        fill: #777a7d;
+      }
+
+      .cls-26 {
+        letter-spacing: -.44em;
+      }
+
+      .cls-27 {
+        letter-spacing: -.44em;
+      }
+
+      .cls-28 {
+        letter-spacing: -.44em;
+      }
+
+      .cls-11, .cls-15 {
+        fill: #858789;
+      }
+
+      .cls-12 {
+        fill: #686868;
+        font-size: 10px;
+      }
+
+      .cls-29 {
+        letter-spacing: -.49em;
+      }
+
+      .cls-30 {
+        letter-spacing: -.49em;
+      }
+
+      .cls-31 {
+        letter-spacing: -.5em;
+      }
+
+      .cls-32 {
+        letter-spacing: -.51em;
+      }
+
+      .cls-33 {
+        letter-spacing: -.51em;
+      }
+
+      .cls-34 {
+        letter-spacing: -.51em;
+      }
+
+      .cls-35 {
+        letter-spacing: -.51em;
+      }
+
+      .cls-36 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-37 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-38 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-24 {
+        font-size: 21px;
+      }
+
+      .cls-39 {
+        letter-spacing: 0em;
+      }
+
+      .cls-14 {
+        font-size: 19px;
+      }
+
+      .cls-16 {
+        fill: #6c6f73;
+      }
+
+      .cls-40 {
+        letter-spacing: .01em;
+      }
+
+      .cls-41 {
+        letter-spacing: .01em;
+      }
+
+      .cls-42 {
+        letter-spacing: .01em;
+      }
+    </style>
+  </defs>
+  <g id="header">
+    <text class="cls-21" transform="translate(64.02 61) scale(1.01 1)"><tspan x="0" y="0">SHALR</tspan></text>
+    <text class="cls-13" transform="translate(654.43 60) scale(1.01 1)"><tspan x="0" y="0">主页</tspan></text>
+    <g class="cls-19">
+      <text class="cls-10" transform="translate(712.16 60) scale(1.01 1)"><tspan x="0" y="0">视频</tspan></text>
+    </g>
+    <g class="cls-19">
+      <text class="cls-7" transform="translate(770.89 60) scale(1.01 1)"><tspan x="0" y="0">美术</tspan></text>
+    </g>
+    <text class="cls-13" transform="translate(830.64 60) scale(1.01 1)"><tspan x="0" y="0">联系</tspan></text>
+    <line class="cls-1" x1="770.41" y1="68.74" x2="794.71" y2="68.74"/>
+    <line class="cls-2" x1="62" y1="97" x2="859" y2="97"/>
+  </g>
+  <g id="back-navigation">
+    <path class="cls-3" d="M72.66,85.72h-10M62.66,85.72l4-3M62.66,85.72l4,3"/>
+    <text class="cls-16" transform="translate(81.66 89.72)"><tspan x="0" y="0">返回美术作品</tspan></text>
+  </g>
+  <g id="project-navigation">
+    <line class="cls-2" x1="65" y1="1166.36" x2="857" y2="1166.36"/>
+    <path class="cls-4" d="M77,1193.07h-10M67,1193.07l4-3M67,1193.07l4,3"/>
+    <g class="cls-19">
+      <text class="cls-8" transform="translate(87 1198.0013)"><tspan x="0" y="0">上一个作品</tspan></text>
+    </g>
+    <g class="cls-19">
+      <text class="cls-8" transform="translate(424.5469 1198.765)"><tspan x="0" y="0">全部美术作品 </tspan></text>
+    </g>
+    <text class="cls-5" transform="translate(776.0936 1198.0009)"><tspan x="0" y="0">下一个作品</tspan></text>
+    <path class="cls-4" d="M844,1193.07h10M854,1193.07l-4-3M854,1193.07l-4,3"/>
+    <line class="cls-2" x1="65" y1="1225.73" x2="857" y2="1225.73"/>
+  </g>
+  <g id="footer">
+    <text class="cls-20" transform="translate(62 1287.6607)"><tspan x="0" y="0">SHALR</tspan></text>
+  </g>
+  <g id="project-heading">
+    <g class="cls-19">
+      <text class="cls-22" transform="translate(61.3 148.76)"><tspan x="0" y="0">PHO</tspan><tspan class="cls-38" x="23.84" y="0">T</tspan><tspan x="30.36" y="0">O WORKS / 2026</tspan></text>
+    </g>
+    <g class="cls-19">
+      <text class="cls-18" transform="translate(61.34 196.7)"><tspan x="0" y="0">林荫入口</tspan></text>
+    </g>
+    <g class="cls-19">
+      <text class="cls-14" transform="translate(62 224.35)"><tspan x="0" y="0">影像与路径</tspan></text>
+    </g>
+  </g>
+  <g id="project-sidebar">
+    <g class="cls-19">
+      <text class="cls-17" transform="translate(646.49 262.6)"><tspan x="0" y="0">01 / 06</tspan></text>
+    </g>
+    <text class="cls-6" transform="translate(647.07 297.19)"><tspan x="0" y="0">树影把入口切成明暗两</tspan><tspan class="cls-36" x="160" y="0">层</tspan><tspan class="cls-27" x="174.98" y="0">，</tspan><tspan x="0" y="31.2">白色雕塑从枝叶之间探</tspan><tspan class="cls-36" x="160" y="31.2">出</tspan><tspan class="cls-27" x="174.98" y="31.2">，</tspan><tspan x="0" y="62.4">像一段尚未开始的故</tspan><tspan class="cls-41" x="144" y="62.4">事</tspan><tspan class="cls-34" x="160.18" y="62.4">。</tspan></text>
+    <text class="cls-12" transform="translate(62.3 589.08)"><tspan x="0" y="0">明暗两</tspan><tspan class="cls-37" x="30" y="0">层</tspan><tspan class="cls-26" x="39.36" y="0">，</tspan><tspan x="45" y="0">是&quot;门槛&quot;的心</tspan><tspan class="cls-40" x="104.48" y="0">境</tspan><tspan class="cls-33" x="114.59" y="0">。</tspan><tspan x="119.48" y="0" xml:space="preserve"> 树影把入口切成明</tspan><tspan class="cls-37" x="201.72" y="0">暗</tspan><tspan class="cls-26" x="211.08" y="0">，</tspan><tspan x="216.72" y="0">说明人正站在一个交界处</tspan><tspan class="cls-31" x="326.72" y="0">：</tspan><tspan x="331.72" y="0">外面是已知</tspan><tspan class="cls-39" x="381.72" y="0">的</tspan><tspan class="cls-30" x="391.63" y="0">、</tspan><tspan x="396.72" y="0">日常</tspan><tspan class="cls-37" x="416.72" y="0">的</tspan><tspan class="cls-26" x="426.08" y="0">，</tspan><tspan x="431.72" y="0">里面是未知</tspan><tspan class="cls-39" x="481.72" y="0">的</tspan><tspan class="cls-29" x="491.63" y="0">、</tspan><tspan x="496.72" y="0">被遮蔽</tspan><tspan class="cls-42" x="526.72" y="0">的</tspan><tspan class="cls-32" x="536.83" y="0">。</tspan><tspan x="0" y="13">这种切分不是阻</tspan><tspan class="cls-37" x="70" y="13">隔</tspan><tspan class="cls-26" x="79.36" y="13">，</tspan><tspan x="85" y="13">而是邀请——光与影同时存</tspan><tspan class="cls-37" x="201.76" y="13">在</tspan><tspan class="cls-26" x="211.12" y="13">，</tspan><tspan x="216.76" y="13">意味着进入是可能</tspan><tspan class="cls-37" x="296.76" y="13">的</tspan><tspan class="cls-26" x="306.12" y="13">，</tspan><tspan x="311.76" y="13">但需要跨过一道界</tspan><tspan class="cls-40" x="391.76" y="13">线</tspan><tspan class="cls-33" x="401.87" y="13">。</tspan><tspan x="406.76" y="13">心境</tspan><tspan class="cls-37" x="426.76" y="13">上</tspan><tspan class="cls-26" x="436.12" y="13">，</tspan><tspan x="441.76" y="13">这是站在门</tspan><tspan class="cls-39" x="491.76" y="13">口</tspan><tspan class="cls-30" x="501.67" y="13">、</tspan><tspan x="506.76" y="13">还没迈步</tspan><tspan x="0" y="26">的那一</tspan><tspan class="cls-40" x="30" y="26">刻</tspan><tspan class="cls-35" x="40.11" y="26">。</tspan><tspan x="0" y="52">合起来</tspan><tspan class="cls-37" x="30" y="52">看</tspan><tspan class="cls-26" x="39.36" y="52">，</tspan><tspan x="45" y="52">这句话的心境是</tspan><tspan class="cls-31" x="115" y="52">：</tspan><tspan x="120" y="52">安</tspan><tspan class="cls-39" x="130" y="52">静</tspan><tspan class="cls-30" x="139.91" y="52">、</tspan><tspan x="145" y="52">克</tspan><tspan class="cls-39" x="155" y="52">制</tspan><tspan class="cls-30" x="164.91" y="52">、</tspan><tspan x="170" y="52">略带神</tspan><tspan class="cls-37" x="200" y="52">秘</tspan><tspan class="cls-26" x="209.36" y="52">，</tspan><tspan x="215" y="52">处在&quot;即将&quot;而非&quot;已经&quot;的状态</tspan><tspan class="cls-40" x="343.96" y="52">里</tspan><tspan class="cls-33" x="354.07" y="52">。</tspan><tspan x="358.96" y="52" xml:space="preserve"> 说话的人没有急着走进</tspan><tspan class="cls-37" x="461.2" y="52">去</tspan><tspan class="cls-28" x="470.56" y="52">，</tspan><tspan x="476.2" y="52">而是停在明暗交</tspan><tspan x="0" y="65">界</tspan><tspan class="cls-37" x="10" y="65">处</tspan><tspan class="cls-26" x="19.36" y="65">，</tspan><tspan x="25" y="65">看着那个白色</tspan><tspan class="cls-39" x="85" y="65">的</tspan><tspan class="cls-30" x="94.91" y="65">、</tspan><tspan x="100" y="65">探出头来的东</tspan><tspan class="cls-37" x="160" y="65">西</tspan><tspan class="cls-26" x="169.36" y="65">，</tspan><tspan x="175" y="65">心里知道——故事还没开</tspan><tspan class="cls-37" x="281.76" y="65">始</tspan><tspan class="cls-26" x="291.12" y="65">，</tspan><tspan x="296.76" y="65">但已经在那里等着</tspan><tspan class="cls-40" x="376.76" y="65">了</tspan><tspan class="cls-33" x="386.87" y="65">。</tspan></text>
+    <line class="cls-2" x1="646.49" y1="378.97" x2="854.49" y2="378.97"/>
+    <g>
+      <g class="cls-19">
+        <text class="cls-15" transform="translate(646.49 413.75)"><tspan x="0" y="0">年份</tspan></text>
+      </g>
+      <g class="cls-19">
+        <text class="cls-23" transform="translate(646.49 439.75)"><tspan x="0" y="0">2026</tspan></text>
+      </g>
+    </g>
+    <g>
+      <g class="cls-19">
+        <text class="cls-15" transform="translate(646.49 485.83)"><tspan x="0" y="0">类别</tspan></text>
+      </g>
+      <g class="cls-19">
+        <text class="cls-9" transform="translate(646.49 511.83)"><tspan x="0" y="0">影像与路径</tspan></text>
+      </g>
+    </g>
+    <g>
+      <g class="cls-19">
+        <text class="cls-15" transform="translate(646.49 561.65)"><tspan x="0" y="0">创作</tspan></text>
+      </g>
+      <g class="cls-19">
+        <text class="cls-23" transform="translate(646.49 587.65)"><tspan x="0" y="0">SHALR</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g id="details-heading">
+    <g class="cls-19">
+      <text class="cls-24" transform="translate(65.5 751.53)"><tspan x="0" y="0">辅助图形与元素</tspan></text>
+    </g>
+    <line class="cls-2" x1="65.5" y1="765.53" x2="856.5" y2="765.53"/>
+  </g>
+  <g id="detail-sculpture">
+    <rect class="cls-1" x="62" y="793.53" width="388" height="285"/>
+  </g>
+  <g id="detail-architecture">
+    <rect class="cls-1" x="471" y="793.53" width="388" height="285"/>
+  </g>
+  <g class="cls-19">
+    <text class="cls-11" transform="translate(62 1102.5336)"><tspan x="0" y="0">01 — </tspan></text>
+    <text class="cls-11" transform="translate(91.35 1102.532)"><tspan x="0" y="0">辅助图形</tspan></text>
+  </g>
+  <g class="cls-19">
+    <text class="cls-11" transform="translate(471 1102.5346)"><tspan x="0" y="0">02 — </tspan></text>
+    <text class="cls-11" transform="translate(500.35 1102.5329)"><tspan x="0" y="0">色彩主元素</tspan></text>
+  </g>
+  <path class="cls-25" d="M609.84,253.93v306.72H63V253.93h546.84ZM610.84,252.93H62v308.72h548.84V252.93h0Z"/>
+</svg>

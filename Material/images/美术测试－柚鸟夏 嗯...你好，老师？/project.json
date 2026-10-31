@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "art-test-yutori-natsu-um-hello-sensei",
+  "uploadedAt": "2026-10-30T14:25:10.666Z",
+  "title": "美术测试－柚鸟夏 嗯...你好，老师？",
+  "description": "从甜品店一幕提取静态构图，测试较长标题与不同画幅的详情展示。\n由视频抽帧生成，仅作美术引用逻辑测试。",
+  "mood": "奶油黄、暖粉和灰蓝构成温柔的午后色调，玻璃与草莓留下细小亮点。\n\n辅助图形为本体局部裁切，色板由抽帧提取；本项目文案与分类均为测试资料。",
+  "category": "折页",
+  "year": 2026,
+  "creator": "SHALR（入库测试）",
+  "assets": {
+    "image": "/assets/generated-images/art-test-yutori-natsu-um-hello-sensei/image.jpg",
+    "graphic": "/assets/generated-images/art-test-yutori-natsu-um-hello-sensei/graphic.jpg",
+    "palette": "/assets/generated-images/art-test-yutori-natsu-um-hello-sensei/palette.png"
+  }
+}

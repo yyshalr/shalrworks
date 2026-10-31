@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1082">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #e5e5e5;
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        font-family: Inter-Regular, Inter;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        isolation: isolate;
+      }
+
+      .cls-3, .cls-5 {
+        fill: #666b70;
+        font-size: 19px;
+      }
+
+      .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #17191b;
+        font-family: SourceHanSansCN-Bold-GBpc-EUC-H, 'Source Han Sans CN';
+        font-size: 48px;
+        font-weight: 700;
+      }
+
+      .cls-2 {
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        font-family: Inter-Medium, Inter;
+        font-weight: 500;
+      }
+
+      .cls-7 {
+        letter-spacing: .02em;
+      }
+
+      .cls-8 {
+        letter-spacing: .02em;
+      }
+
+      .cls-9 {
+        letter-spacing: .05em;
+      }
+
+      .cls-10 {
+        letter-spacing: .05em;
+      }
+
+      .cls-11 {
+        letter-spacing: .05em;
+      }
+    </style>
+  </defs>
+  <rect class="cls-6" y="2" width="1920" height="1080"/>
+  <text class="cls-5" transform="translate(150 107)"><tspan class="cls-11" x="0" y="0">PH</tspan><tspan class="cls-7" x="28.22" y="0">OT</tspan><tspan class="cls-11" x="56" y="0">O </tspan><tspan class="cls-8" x="77.6" y="0">W</tspan><tspan class="cls-10" x="96.48" y="0">OR</tspan><tspan class="cls-9" x="125.31" y="0">K</tspan><tspan class="cls-11" x="138.88" y="0">S</tspan></text>
+  <text class="cls-4" transform="translate(816 209.56)"><tspan x="0" y="0">或是喜欢这些</tspan></text>
+  <text class="cls-3" transform="translate(1669.9804 105.4019)"><tspan x="0" y="0">View All →</tspan></text>
+  <line class="cls-1" y1="1080" x2="1920" y2="1080"/>
+  <rect class="cls-2" x="150" y="321.52" width="390" height="570" rx="8" ry="8"/>
+  <rect class="cls-2" x="560" y="321.52" width="390" height="260" rx="8" ry="8"/>
+  <rect class="cls-2" x="560" y="601.52" width="390" height="290" rx="8" ry="8"/>
+  <rect class="cls-2" x="970" y="321.52" width="390" height="570" rx="8" ry="8"/>
+  <rect class="cls-2" x="1380" y="321.52" width="390" height="260" rx="8" ry="8"/>
+  <rect class="cls-2" x="1380" y="601.52" width="390" height="290" rx="8" ry="8"/>
+</svg>

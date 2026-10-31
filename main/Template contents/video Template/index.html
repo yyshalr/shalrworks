@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="{{description}}" />
+    {{robots}}
+    <meta name="theme-color" content="#ffffff" />
+    <title>{{title}} | shalrworks</title>
+    <link rel="stylesheet" href="/src/foundation.css" />
+    <link rel="stylesheet" href="/src/images.css" />
+    <link rel="stylesheet" href="/src/video-detail.css" />
+  </head>
+  <body class="images-page video-detail">
+    <div class="images-shell">
+      <header class="images-header detail-header">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+        <nav class="images-nav" aria-label="主导航">
+          <a href="/">主页</a>
+          <a href="/videos/" aria-current="page">视频</a>
+          <a href="/images/">美术</a>
+          <a href="/#contact">联系</a>
+        </nav>
+        <a class="detail-back" href="/videos/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m5-5-5 5 5 5" /></svg>
+          返回视频作品
+        </a>
+      </header>
+
+      <main>
+        <!-- 项目内容：标题、分类、年份、时长与视频本体。 -->
+        <div class="detail-heading">
+          <p class="detail-eyebrow">VIDEO WORKS / {{year}}</p>
+          <h1 id="film-title">{{title}}</h1>
+          <p class="detail-meta"><span>{{kind}}</span><span data-film-duration>{{duration}}</span></p>
+        </div>
+
+        <div class="film-layout">
+          <div class="film-main">
+            <div class="film-player" data-film-player>
+              <div class="film-screen">
+                <video controls playsinline preload="metadata" width="{{videoWidth}}" height="{{videoHeight}}" tabindex="0" aria-label="{{title}}，回车或空格播放、暂停" src="{{src}}">
+                  你的浏览器不支持视频播放。<a href="{{src}}">直接打开 {{title}}</a>
+                </video>
+                <div class="film-play-feedback" data-film-feedback aria-hidden="true" hidden></div>
+                <div class="film-boost-tip" data-film-boost-tip role="status" hidden><span>正在加速预览中</span></div>
+                <div class="film-volume-controls" data-film-volume-controls data-film-ui role="group" aria-label="视频音量" hidden>
+                  <div class="film-glass" data-film-glass data-radius="22" aria-hidden="true"></div>
+                  <button type="button" data-film-mute aria-label="静音" aria-pressed="false"></button>
+                  <div class="film-volume" data-film-volume></div>
+                </div>
+                <div class="film-controls" data-film-controls data-film-ui role="group" aria-label="视频播放控制" hidden>
+                  <div class="film-glass" data-film-glass data-radius="12" aria-hidden="true"></div>
+                  <div class="film-actions">
+                    <button type="button" data-film-project="-1" data-film-url="{{previousUrl}}" aria-label="上一个视频" title="上一个视频" {{previousDisabled}}></button>
+                    <button type="button" data-film-play aria-label="播放"></button>
+                    <button type="button" data-film-project="1" data-film-url="{{nextUrl}}" aria-label="下一个视频" title="下一个视频" {{nextDisabled}}></button>
+                  </div>
+                  <div class="film-timeline">
+                    <span class="film-time" data-film-time>00:00</span>
+                    <div class="film-seek" data-film-seek></div>
+                    <span class="film-time" data-film-remaining>−{{duration}}</span>
+                  </div>
+                  <div class="film-speed">
+                    <button type="button" data-film-speed aria-label="播放速度，1 倍" aria-expanded="false" aria-controls="film-speed-panel" title="播放速度"></button>
+                    <div class="film-speed-panel" id="film-speed-panel" data-film-speed-panel role="group" aria-label="选择播放速度" hidden>
+                      <div class="film-glass" data-film-glass data-radius="11" aria-hidden="true"></div>
+                      <div class="film-speed-options">
+                        <button type="button" data-film-rate="0.5" aria-pressed="false">0.5×</button>
+                        <button type="button" data-film-rate="1" aria-pressed="true">1×</button>
+                        <button type="button" data-film-rate="1.5" aria-pressed="false">1.5×</button>
+                        <button type="button" data-film-rate="2" aria-pressed="false">2×</button>
+                      </div>
+                    </div>
+                  </div>
+                  <button type="button" data-film-fullscreen aria-label="全屏播放" aria-pressed="false" hidden></button>
+                </div>
+              </div>
+              <p class="film-error" data-film-error role="alert" hidden>视频暂时无法播放，请稍后重试或直接打开视频文件。</p>
+            </div>
+            <!-- 项目内容：许可中的总结，独立于右侧简介。 -->
+            <p class="film-summary">{{summary}}</p>
+          </div>
+
+          <!-- 项目内容：完整列表序号、简介、类别、软件、音频。 -->
+          <aside class="film-about" aria-label="影片资料">
+            <div class="film-about-heading">
+              <span class="film-position">{{position}}</span>
+              <p class="film-kicker">ABOUT THE FILM</p>
+            </div>
+            <p class="film-intro">{{intro}}</p>
+            <dl class="film-metadata">
+              <div><dt>类别</dt><dd>{{kind}}</dd></div>
+              <div><dt>软件</dt><dd>{{software}}</dd></div>
+              <div><dt>音频</dt><dd>{{audio}}</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <section class="film-stills" aria-labelledby="film-stills-title">
+          <h2 id="film-stills-title">镜头片段</h2>
+          <!-- 项目内容：按实际顺序替换导出帧、替代文本和序号。 -->
+          <div class="film-stills-grid">
+            {{stills}}
+          </div>
+        </section>
+
+        <nav class="film-project-nav" aria-label="视频作品导航">
+          {{previous}}
+          <a href="/videos/">全部视频</a>
+          {{next}}
+        </nav>
+      </main>
+
+      <footer class="detail-footer">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+      </footer>
+    </div>
+    <script type="module" src="/src/video-detail.js"></script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SHALR 的美术作品目录，浏览 LOGO、海报、画册、折页、包装、杂志、概念与网站作品。" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>美术作品 | shalrworks</title>
+    <link rel="stylesheet" href="/src/foundation.css" />
+    <link rel="stylesheet" href="/src/images.css" />
+  </head>
+  <body class="images-page">
+    <div class="images-shell">
+      <header class="images-header">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+        <nav class="images-nav" aria-label="主导航">
+          <a href="/">主页</a>
+          <a href="/videos/">视频</a>
+          <a href="/images/" aria-current="page">美术</a>
+          <a href="/#contact">联系</a>
+        </nav>
+      </header>
+
+      <main>
+        <div class="images-title">
+          <h1>美术作品</h1>
+          <p>ART / SELECTED WORKS</p>
+        </div>
+
+        <div class="images-toolbar">
+          <div class="images-filters" role="group" aria-label="作品分类" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">全部</button>
+            <button type="button" data-filter="logo" aria-pressed="false">LOGO</button>
+            <button type="button" data-filter="poster" aria-pressed="false">海报</button>
+            <button type="button" data-filter="album" aria-pressed="false">画册</button>
+            <button type="button" data-filter="brochure" aria-pressed="false">折页</button>
+            <button type="button" data-filter="packaging" aria-pressed="false">包装</button>
+            <button type="button" data-filter="magazine" aria-pressed="false">杂志</button>
+            <button type="button" data-filter="concept" aria-pressed="false">概念</button>
+            <button type="button" data-filter="website" aria-pressed="false">网站</button>
+          </div>
+          <p class="images-count" role="status" aria-live="polite" aria-atomic="true"><!-- image-count --></p>
+        </div>
+
+        <div id="images-masonry" aria-label="美术作品列表" hidden></div>
+        <div class="images-grid" aria-label="美术作品列表">
+          <!-- image-works -->
+        </div>
+        <p class="images-empty" hidden>别急嘛,先看看别的</p>
+
+        <nav class="images-pagination" aria-label="作品分页">
+          <a href="/images/" aria-current="page" aria-label="第 1 页">01</a>
+        </nav>
+      </main>
+
+      <footer class="images-footer">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+        <span>© 2026</span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/images.js"></script>
+  </body>
+</html>

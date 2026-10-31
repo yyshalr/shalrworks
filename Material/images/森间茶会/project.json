@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "forest-parfait",
+  "uploadedAt": "2026-10-31T00:21:41.000Z",
+  "title": "森间茶会",
+  "description": "林间日光透过新叶洒落，白帽上的蓝玫瑰与手作芭菲相映。勺子轻抵唇边，像在邀请谁同坐下午茶。",
+  "mood": "森绿与米白铺底，蓝紫玫瑰点出清冷。\n\n光影从叶隙漏下，空气里有奶油与微风的味道。\n\n辅助图形取自帽上蓝玫瑰，色板由林间自然光提取。",
+  "category": "概念",
+  "year": 2026,
+  "creator": "SHALR",
+  "assets": {
+    "image": "/assets/generated-images/forest-parfait/image.jpg",
+    "graphic": "/assets/generated-images/forest-parfait/graphic.png",
+    "palette": "/assets/generated-images/forest-parfait/palette.png"
+  }
+}

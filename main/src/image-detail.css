@@ -1,0 +1,259 @@
+.image-detail {
+  --ink: #17191b;
+  --ink-soft: #737679;
+  --detail-line: #dedfdf;
+}
+
+.image-detail .images-shell {
+  width: min(86.5353%, 1200px);
+}
+
+.art-header {
+  position: relative;
+  min-height: clamp(98px, 10.53vw, 138px);
+  padding-block: 16px 20px;
+  border-color: var(--detail-line);
+}
+
+.art-header .images-nav {
+  gap: clamp(18px, 3.8vw, 52px);
+  font-size: clamp(12px, 1.3vw, 16px);
+}
+
+.art-back {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #6c6f73;
+  font-size: 12px;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+.art-back svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.art-heading {
+  margin: 40px 0 21px;
+}
+
+.art-kicker {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: clamp(11px, 1.2vw, 15px);
+  line-height: 1.4;
+}
+
+.art-heading h1 {
+  margin: 8px 0 0;
+  font-size: clamp(32px, 4.34vw, 56px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.art-subtitle {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: clamp(18px, 2.06vw, 26px);
+  line-height: 1.2;
+}
+
+.art-project-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.64fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(24px, 4.34vw, 60px);
+}
+
+.art-hero,
+.art-elements figure {
+  margin: 0;
+}
+
+.art-image-frame {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.art-image-frame img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.art-mood {
+  margin-top: 16px;
+  color: #686868;
+  font-size: clamp(10px, 1.085vw, 15px);
+  line-height: 1.3;
+}
+
+.art-mood p {
+  margin: 0;
+}
+
+.art-mood p + p {
+  margin-top: 13px;
+}
+
+.art-index {
+  margin: 0 0 14px;
+  font-size: clamp(14px, 1.52vw, 20px);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.art-description {
+  margin: 0;
+  font-size: clamp(16px, 1.74vw, 22px);
+  line-height: 1.95;
+}
+
+.art-metadata {
+  display: grid;
+  gap: 26px;
+  margin: 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--detail-line);
+}
+
+.art-metadata dt {
+  color: var(--ink-soft);
+  font-size: clamp(12px, 1.3vw, 16px);
+  line-height: 1.5;
+}
+
+.art-metadata dd {
+  margin: 8px 0 0;
+  font-size: clamp(14px, 1.52vw, 20px);
+  line-height: 1.5;
+}
+
+.art-elements {
+  margin-top: 72px;
+}
+
+.art-elements h2 {
+  margin: 0 0 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--detail-line);
+  font-size: clamp(21px, 2.28vw, 28px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.art-elements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.28vw, 32px);
+}
+
+.art-elements figcaption {
+  margin-top: 14px;
+  color: var(--ink-soft);
+  font-size: clamp(11px, 1.2vw, 15px);
+  line-height: 1.5;
+}
+
+.art-project-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 58px;
+  padding-block: 7px;
+  border-block: 1px solid var(--detail-line);
+  font-size: clamp(12px, 1.3vw, 16px);
+}
+
+.art-project-nav a,
+.art-project-nav button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #414447;
+  text-decoration: none;
+}
+
+.art-project-nav button:disabled {
+  color: var(--ink-soft);
+}
+
+.art-footer {
+  display: flex;
+  min-height: 122px;
+  align-items: center;
+}
+
+.art-footer .images-brand {
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 700px) {
+  .image-detail .images-shell {
+    width: calc(100% - 40px);
+  }
+
+  .art-header {
+    min-height: 106px;
+    padding-block: 12px 30px;
+  }
+
+  .art-heading {
+    margin-top: 30px;
+  }
+
+  .art-project-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .art-mood {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .art-metadata {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+  }
+
+  .art-elements {
+    margin-top: 40px;
+  }
+
+  .art-elements-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .art-project-nav {
+    gap: 8px;
+    margin-top: 36px;
+  }
+
+  .art-project-nav a,
+  .art-project-nav button {
+    gap: 4px;
+  }
+
+  .art-footer {
+    min-height: 96px;
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "image",
+  "id": "balloon-bouquet",
+  "uploadedAt": "2026-10-31T00:21:41.000Z",
+  "title": "气球花束",
+  "description": "心形粉气球牵着花束升空，蓝白洋装转身回望。砖红小巷与淡粉天光交叠，像一封写给夏日的情书。",
+  "mood": "樱粉与雾蓝对撞，白裙与玫瑰柔化边界。\n\n气球线弯成心形，花束里藏着没说出口的那句话。\n\n辅助图形取自心形气球，色板由粉蓝天空提取。",
+  "category": "概念",
+  "year": 2026,
+  "creator": "SHALR",
+  "assets": {
+    "image": "/assets/generated-images/balloon-bouquet/image.jpg",
+    "graphic": "/assets/generated-images/balloon-bouquet/graphic.png",
+    "palette": "/assets/generated-images/balloon-bouquet/palette.png"
+  }
+}

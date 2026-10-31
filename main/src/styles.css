@@ -1,0 +1,154 @@
+.experience {
+  --photo-title-size: clamp(28px, 3vw, 44px);
+  --photo-title-height: calc(var(--photo-title-size) * 1.15);
+  --photo-title-center: calc(22px + var(--photo-title-height) * 2);
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  padding: calc(var(--photo-title-center) + var(--photo-title-height) / 2 + 32px) var(--margin);
+  overflow: clip;
+  isolation: isolate;
+  background: var(--paper, #f7f7f6);
+}
+
+.topbar {
+  position: absolute;
+  inset: calc(var(--photo-title-center) - var(--photo-title-height) / 2) var(--margin) auto;
+  text-align: center;
+  z-index: 2;
+}
+
+.photo-section-title {
+  margin: 0;
+  font-size: var(--photo-title-size);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.wordmark {
+  position: absolute;
+  left: 50%;
+  bottom: var(--photo-title-center);
+  transform: translate(-50%, 50%);
+  width: max-content;
+  max-width: calc(100% - var(--margin) * 2);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: #a8a8a8;
+  font-size: calc(var(--step-small) * 2);
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+}
+
+.wordmark:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.photo-layout {
+  display: grid;
+  align-items: center;
+  width: min(1320px, 100%);
+  min-width: 0;
+  margin-inline: auto;
+}
+
+#photo-bounce-cards,
+.photo-fallback {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.photo-layout:has(.bounce-cards) .photo-fallback {
+  display: none;
+}
+
+.photo-bounce-stage {
+  height: 460px;
+  width: 100%;
+}
+
+.photo-bounce-stage .bounce-cards__card {
+  aspect-ratio: auto;
+}
+
+.photo-bounce-stage .bounce-cards__card img {
+  height: auto;
+}
+
+.photo-bounce-stage .bounce-cards__card:focus-visible,
+.work-card:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.photo-fallback {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.work-card {
+  display: block;
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.work-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.work-card__caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding-block: 10px;
+  font-size: 13px;
+}
+
+.work-card__caption span {
+  color: var(--ink-soft);
+}
+
+.photo-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .experience {
+    /* 保留原窄屏标题 76px 的起点，再下移 1.5 个标题高度。 */
+    --photo-title-center: calc(76px + var(--photo-title-height) * 2);
+    padding: calc(var(--photo-title-center) + var(--photo-title-height) / 2 + 24px) 20px;
+  }
+
+  .topbar {
+    left: 20px;
+    right: 20px;
+  }
+
+  #photo-bounce-cards {
+    display: none;
+  }
+
+  .photo-fallback {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #photo-bounce-cards {
+    display: none;
+  }
+}

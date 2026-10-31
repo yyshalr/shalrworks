@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="shalrworks：SHALR 的影像与平面设计作品选。"
+    />
+    <meta name="theme-color" content="#f7f7f6" />
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        @view-transition { navigation: auto; }
+      }
+    </style>
+    <title>shalrworks | Selected Works</title>
+    <link rel="stylesheet" href="/src/foundation.css" />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <!-- 在样式之后初始化，避免构建重排 head 标签时跳过首页转场。 -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <main class="works-page">
+      <section class="page-home" id="home" aria-labelledby="home-title">
+        <video
+          class="home-video"
+          poster="/assets/images/timeline-hero-poster.jpg"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+        >
+          <source src="/assets/video/timeline-hero.mp4" type="video/mp4" />
+        </video>
+
+        <header class="home-header">
+          <h1 class="home-brand" id="home-title" aria-label="SHALR">
+            <a href="#home">
+              <span>S</span>
+              <span>H</span>
+              <span>A</span>
+              <span>L</span>
+              <span>R</span>
+            </a>
+          </h1>
+          <nav class="home-nav" aria-label="主导航">
+            <a href="#home" aria-current="page">主页</a>
+            <a href="/videos/">视频</a>
+            <a href="/images/">美术</a>
+            <a href="#contact">联系</a>
+          </nav>
+        </header>
+
+        <div class="home-main">
+          <figure class="home-mark">
+            <img src="/assets/images/home-mark.svg" alt="素枘生花书法字标" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="page-video" id="video-works" aria-labelledby="video-title">
+        <div class="video-artboard">
+          <h2 class="video-title" id="video-title">
+            你可能喜欢这些
+          </h2>
+
+          <div id="home-video-projects"></div>
+          <div class="home-video-fallback">
+            <div class="home-video-layout">
+              <aside class="video-work-copy">
+                <!-- home-video-info -->
+              </aside>
+              <div class="home-video-static-cards" aria-label="视频作品">
+                <!-- home-video-works -->
+              </div>
+            </div>
+          </div>
+          <a class="video-more" href="/videos/">没看够?点我获取更多</a>
+        </div>
+      </section>
+
+      <section
+        class="experience"
+        id="photo-works"
+        aria-labelledby="hero-title"
+      >
+        <header class="topbar">
+          <h2 class="photo-section-title" id="hero-title">或许你更喜欢</h2>
+        </header>
+
+        <div class="photo-layout">
+          <div id="photo-bounce-cards"></div>
+          <div class="photo-fallback" aria-label="美术作品">
+            <!-- home-image-works -->
+          </div>
+        </div>
+        <a class="wordmark" href="/images/">没看够?点我获取更多</a>
+      </section>
+
+      <section class="page-contact" id="contact" aria-labelledby="contact-title">
+        <div id="contact-waves" aria-hidden="true"></div>
+        <div class="contact-shell">
+          <div class="contact-intro">
+            <p class="contact-kicker">CONTACT</p>
+            <h2 id="contact-title">让我们为未来<br />添砖java~</h2>
+            <p class="contact-lead">
+              如果你想合作<br />
+              或是一起做点事<br />
+              或者只是来打个招呼<br />
+              欢迎你的联系
+            </p>
+            <a class="contact-cta" href="mailto:wq1747316431@163.com">发送邮件 →</a>
+          </div>
+          <div class="contact-details" aria-label="联系方式">
+            <h3>Email</h3>
+            <a href="mailto:wq1747316431@163.com">wq1747316431@163.com</a>
+          </div>
+        </div>
+        <footer class="contact-footer">
+          <a href="#home" aria-label="SHALR，回到首页">SHALR</a>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="/src/site.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

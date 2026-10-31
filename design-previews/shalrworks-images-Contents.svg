@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="984" height="1599" viewBox="0 0 984 1599" version="1.1" role="img" aria-labelledby="document-title document-description">
+<title id="document-title">SHALR 美术作品目录</title>
+<desc id="document-description">按目录预览图原尺寸重绘。文字、封面边框及图标均为独立可编辑矢量对象，无嵌入位图。</desc>
+<g id="background" inkscape:groupmode="layer" inkscape:label="白色背景">
+<rect id="page-background" x="0" y="0" width="984" height="1599" fill="#ffffff"/>
+</g>
+<g id="header" inkscape:groupmode="layer" inkscape:label="页眉与导航">
+<text x="64.5" y="62" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="18" font-weight="700" fill="#17191b" letter-spacing="4.4">SHALR</text>
+<text x="679" y="62" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#565b60">主页</text>
+<text x="743" y="62" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#565b60">视频</text>
+<text x="808" y="62" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="600" fill="#17191b">美术</text>
+<line x1="808" y1="71" x2="835" y2="71" stroke="#17191b" stroke-width="1"/>
+<text x="873" y="62" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#565b60">联系</text>
+<line x1="64.5" y1="99.5" x2="919.5" y2="99.5" stroke="#dadcde" stroke-width="1"/>
+</g>
+<g id="heading" inkscape:groupmode="layer" inkscape:label="目录标题">
+<text x="64.5" y="182" font-family="PingFang SC, Source Han Sans SC, sans-serif" font-size="46" font-weight="600" fill="#17191b" letter-spacing="-1.3">美术作品</text>
+<text x="919.5" y="179" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="13" font-weight="400" fill="#707479" text-anchor="end">ART / SELECTED WORKS</text>
+</g>
+<g id="filters" inkscape:groupmode="layer" inkscape:label="分类筛选与作品数量">
+<text x="64.5" y="249" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="500" fill="#17191b">全部</text>
+<text x="134" y="249" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#707479">摄影</text>
+<text x="201" y="249" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#707479">视觉设计</text>
+<text x="303" y="249" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#707479">插画</text>
+<line x1="64.5" y1="259" x2="94.5" y2="259" stroke="#17191b" stroke-width="1.3"/>
+<text x="919.5" y="249" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#707479" text-anchor="end">06 组作品</text>
+</g>
+<g id="work-01" inkscape:groupmode="layer" inkscape:label="01 林荫入口">
+<rect id="cover-01" x="64.5" y="292.5" width="416" height="270" rx="0" fill="#ffffff" stroke="#17191b" stroke-width="1"/>
+<text x="64.5" y="600.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#17191b" letter-spacing="-0.3">林荫入口</text>
+<path d="M457.5 600.5l12 -12 M460.5 588.5h9v9" fill="none" stroke="#17191b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.5" y="629.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#707479">影像与路径 / 2026</text>
+</g>
+<g id="work-02" inkscape:groupmode="layer" inkscape:label="02 光影边界">
+<rect id="cover-02" x="503.5" y="292.5" width="416" height="270" rx="0" fill="#ffffff" stroke="#17191b" stroke-width="1"/>
+<text x="503.5" y="600.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#17191b" letter-spacing="-0.3">光影边界</text>
+<path d="M896.5 600.5l12 -12 M899.5 588.5h9v9" fill="none" stroke="#17191b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="503.5" y="629.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#707479">摄影 / 2026</text>
+</g>
+<g id="work-03" inkscape:groupmode="layer" inkscape:label="03 静物练习">
+<rect id="cover-03" x="64.5" y="683.5" width="416" height="270" rx="0" fill="#ffffff" stroke="#17191b" stroke-width="1"/>
+<text x="64.5" y="991.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#17191b" letter-spacing="-0.3">静物练习</text>
+<path d="M457.5 991.5l12 -12 M460.5 979.5h9v9" fill="none" stroke="#17191b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.5" y="1020.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#707479">摄影 / 2026</text>
+</g>
+<g id="work-04" inkscape:groupmode="layer" inkscape:label="04 色彩切片">
+<rect id="cover-04" x="503.5" y="683.5" width="416" height="270" rx="0" fill="#ffffff" stroke="#17191b" stroke-width="1"/>
+<text x="503.5" y="991.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#17191b" letter-spacing="-0.3">色彩切片</text>
+<path d="M896.5 991.5l12 -12 M899.5 979.5h9v9" fill="none" stroke="#17191b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="503.5" y="1020.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#707479">视觉设计 / 2026</text>
+</g>
+<g id="work-05" inkscape:groupmode="layer" inkscape:label="05 山间来信">
+<rect id="cover-05" x="64.5" y="1073.5" width="416" height="264" rx="0" fill="#ffffff" stroke="#17191b" stroke-width="1"/>
+<text x="64.5" y="1375.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#17191b" letter-spacing="-0.3">山间来信</text>
+<path d="M457.5 1375.5l12 -12 M460.5 1363.5h9v9" fill="none" stroke="#17191b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64.5" y="1404.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#707479">插画 / 2026</text>
+</g>
+<g id="work-06" inkscape:groupmode="layer" inkscape:label="06 城市留白">
+<rect id="cover-06" x="503.5" y="1073.5" width="416" height="264" rx="0" fill="#ffffff" stroke="#17191b" stroke-width="1"/>
+<text x="503.5" y="1375.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="22" font-weight="500" fill="#17191b" letter-spacing="-0.3">城市留白</text>
+<path d="M896.5 1375.5l12 -12 M899.5 1363.5h9v9" fill="none" stroke="#17191b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="503.5" y="1404.5" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#707479">摄影 / 2026</text>
+</g>
+<g id="pagination" inkscape:groupmode="layer" inkscape:label="分页">
+<line x1="64.5" y1="1451.5" x2="919.5" y2="1451.5" stroke="#dadcde" stroke-width="1"/>
+<text x="447" y="1491" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#17191b" text-anchor="middle">01</text>
+<line x1="439" y1="1498" x2="455" y2="1498" stroke="#17191b" stroke-width="1"/>
+<text x="494" y="1491" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#707479" text-anchor="middle">02</text>
+<path d="M534 1487h10 m-4 -3 4 3 -4 3" fill="none" stroke="#707479" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="64.5" y1="1519" x2="919.5" y2="1519" stroke="#dadcde" stroke-width="1"/>
+</g>
+<g id="footer" inkscape:groupmode="layer" inkscape:label="页脚">
+<text x="64.5" y="1560" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="15" font-weight="700" fill="#17191b" letter-spacing="3.3">SHALR</text>
+<text x="919.5" y="1561" font-family="Arial, Source Han Sans SC, PingFang SC, sans-serif" font-size="14" font-weight="400" fill="#707479" text-anchor="end">© 2026</text>
+</g>
+</svg>

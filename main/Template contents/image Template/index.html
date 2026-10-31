@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="{{description}}" />
+    {{robots}}
+    <meta name="theme-color" content="#ffffff" />
+    <title>{{title}} | shalrworks</title>
+    <link rel="stylesheet" href="/src/foundation.css" />
+    <link rel="stylesheet" href="/src/images.css" />
+    <link rel="stylesheet" href="/src/image-detail.css" />
+  </head>
+  <body class="images-page image-detail">
+    <div class="images-shell">
+      <header class="images-header art-header">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+        <nav class="images-nav" aria-label="主导航">
+          <a href="/">主页</a>
+          <a href="/videos/">视频</a>
+          <a href="/images/" aria-current="page">美术</a>
+          <a href="/#contact">联系</a>
+        </nav>
+        <a class="art-back" href="/images/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m5-5-5 5 5 5" /></svg>
+          返回美术作品
+        </a>
+      </header>
+
+      <main>
+        <!-- 项目内容：年份、标题、类别。 -->
+        <div class="art-heading">
+          <p class="art-kicker">ART WORKS / {{year}}</p>
+          <h1>{{title}}</h1>
+          <p class="art-subtitle">{{kind}}</p>
+        </div>
+
+        <div class="art-project-grid">
+          <div class="art-main">
+            <!-- 项目内容：主图、原图链接、替代文本及意境文案。 -->
+            <figure class="art-hero">
+              <a class="art-image-frame" href="{{image}}" aria-label="查看{{title}}原图">
+                <img src="{{image}}" alt="{{title}} 美术作品" width="{{width}}" height="{{height}}" fetchpriority="high" />
+              </a>
+            </figure>
+            <div class="art-mood">
+              {{mood}}
+            </div>
+          </div>
+
+          <aside class="art-sidebar" aria-label="作品简介与资料">
+            <!-- 序号与相邻作品以全部项目排序为准。 -->
+            <p class="art-index">{{position}}</p>
+            <p class="art-description">{{summary}}</p>
+            <dl class="art-metadata">
+              <div><dt>年份</dt><dd>{{year}}</dd></div>
+              <div><dt>类别</dt><dd>{{kind}}</dd></div>
+              <div><dt>创作</dt><dd>{{creator}}</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <section class="art-elements" aria-labelledby="art-elements-title">
+          <h2 id="art-elements-title">辅助图形与元素</h2>
+          <!-- 项目内容：分别替换辅助图形、色彩主元素、原图链接与替代文本。 -->
+          <div class="art-elements-grid">
+            <figure>
+              <a class="art-image-frame" href="{{graphic}}" aria-label="查看{{title}}辅助图形原图">
+                <img src="{{graphic}}" alt="{{title}} 辅助图形" width="{{graphicWidth}}" height="{{graphicHeight}}" loading="lazy" />
+              </a>
+              <figcaption>01 — 辅助图形</figcaption>
+            </figure>
+            <figure>
+              <a class="art-image-frame" href="{{palette}}" aria-label="查看{{title}}色板原图">
+                <img src="{{palette}}" alt="{{title}} 色板" width="{{paletteWidth}}" height="{{paletteHeight}}" loading="lazy" />
+              </a>
+              <figcaption>02 — 色彩主元素</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- 相邻项目由全部作品序列生成，首尾保持原生禁用。 -->
+        <nav class="art-project-nav" aria-label="作品导航">
+          {{previous}}
+          <a href="/images/">全部美术作品</a>
+          {{next}}
+        </nav>
+      </main>
+
+      <footer class="art-footer">
+        <a class="images-brand" href="/" aria-label="SHALR，回到首页">SHALR</a>
+      </footer>
+    </div>
+  </body>
+</html>
