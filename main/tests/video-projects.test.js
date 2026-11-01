@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { copyFileSync, existsSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, readlinkSync, readdirSync, realpathSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { isAbsolute, join } from "node:path";
+import { delimiter, dirname, isAbsolute, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import test from "node:test";
+import ffprobeStatic from "ffprobe-static";
 import { loadVideoProjects, prepareVideoProjects, videoCatalog } from "../scripts/video-projects.js";
 
 const repository = fileURLToPath(new URL("../../", import.meta.url));
@@ -188,5 +189,8 @@ test("不覆盖未知生成目录，模板填充错误保留上一版产物", (t
 });
 
 test("DOCX 导入器先验证素材，再写新格式 JSON，重名不覆盖", () => {
-  execFileSync("python3", [join(repository, "main/tests/test_video_import.py")], { stdio: "pipe" });
+  execFileSync("python3", [join(repository, "main/tests/test_video_import.py")], {
+    stdio: "pipe",
+    env: { ...process.env, PATH: `${dirname(ffprobeStatic.path)}${delimiter}${process.env.PATH ?? ""}` },
+  });
 });
