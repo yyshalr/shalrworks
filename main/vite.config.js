@@ -119,7 +119,7 @@ const contentsPages = {
         </a>`).join("") : '<p class="photo-empty">暂无美术作品</p>').replace("<!-- home-video-info -->", videoInfo)
         .replace("<!-- home-video-works -->", catalog.length ? catalog.map((work) => `
           <a class="home-video-card" href="${escapeHtml(work.url)}">
-            <img src="${escapeHtml(work.poster)}" alt="${escapeHtml(work.title)} 视频封面" width="${work.width}" height="${work.height}" loading="lazy" />
+            <span class="home-video-card__cover"><img src="${escapeHtml(work.poster)}" alt="${escapeHtml(work.title)} 视频封面" width="${work.width}" height="${work.height}" loading="lazy" /></span>
             <span>${escapeHtml(work.title)} · ${work.duration}</span>
           </a>`).join("") : '<p class="home-video-empty">暂无视频作品</p>');
     }

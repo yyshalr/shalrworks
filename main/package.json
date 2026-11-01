@@ -1,7 +1,7 @@
 {
   "name": "shalrworks-main",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "scripts": {
     "import:videos": "python3 scripts/import-video-projects.py",

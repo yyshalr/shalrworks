@@ -12,9 +12,9 @@
 
 ## 参数化与引用
 
-`index.html` 中的 `{{title}}`、`{{description}}`、`{{kind}}`、`{{year}}`、`{{software}}`、`{{audio}}`、`{{duration}}`、`{{src}}` 为转义文字或地址；`{{intro}}`、`{{summary}}`、`{{stills}}`、`{{previous}}`、`{{next}}`、`{{robots}}` 是生成器控制的换行、图片、导航及元信息片段；`{{position}}` 来自完整序列。简介与总结来自独立字段，不接受用户原始 HTML。
+`index.html` 中的 `{{title}}`、`{{description}}`、`{{kind}}`、`{{year}}`、`{{software}}`、`{{audio}}`、`{{duration}}`、`{{src}}`、`{{poster}}` 为转义文字或地址；`{{intro}}`、`{{summary}}`、`{{stills}}`、`{{previous}}`、`{{next}}`、`{{robots}}` 是生成器控制的换行、图片、导航及元信息片段；`{{position}}` 来自完整序列。简介与总结来自独立字段，不接受用户原始 HTML。
 
-详情底部包含“上一个作品／全部视频／下一个作品”，依据完整 Contents 顺序；单个项目时前后均禁用。视频初始显示暂停的本体，不使用 poster，不自动播放；下方仅引用当前项目的三张导出帧。原 `stills/` 留作旧演示文件，已不被自动生成页引用。
+详情底部包含“上一个作品／全部视频／下一个作品”，依据完整 Contents 顺序；单个项目时前后均禁用。视频通过原生 poster 初始显示当前项目封面，不自动播放；首次播放后显示视频画面，后续暂停保留当前帧。下方仅引用当前项目的三张导出帧。原 `stills/` 留作旧演示文件，已不被自动生成页引用。
 
 输入为 `Material/videos/项目标题/project.json`，生成器位于 `main/scripts/video-projects.js`。HTML 写入 `main/.generated/videos/项目标识/index.html` 后作为正式构建入口，输出到 `/videos/项目标识/`；媒体直接读取 `main/dist/assets/generated-videos/id/` 持久素材库，开发 public 目录仅建立相对符号链接，构建保留媒体，不复制许可。无需逐项目手动复制模板或修改入口。数据契约与操作步骤见 [视频自动生成说明](<../../videos contents/README.md>)。
 

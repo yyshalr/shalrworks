@@ -78,7 +78,7 @@ export function renderVideoDetail(template, project, projects, preview = false) 
     const label = previous ? '<span aria-hidden="true">←</span> 上一个作品' : '下一个作品 <span aria-hidden="true">→</span>';
     return item ? `<a href="${e(item.url)}">${label}</a>` : `<button type="button" disabled>${label}</button>`;
   };
-  const text = Object.fromEntries(["title", "description", "year", "kind", "software", "audio", "duration", "src", "videoWidth", "videoHeight"].map((key) => [key, e(project[key])]));
+  const text = Object.fromEntries(["title", "description", "year", "kind", "software", "audio", "duration", "src", "poster", "videoWidth", "videoHeight"].map((key) => [key, e(project[key])]));
   const values = {
     ...text,
     robots: preview ? '<meta name="robots" content="noindex" />' : "",

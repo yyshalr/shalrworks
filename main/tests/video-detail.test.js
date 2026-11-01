@@ -14,12 +14,12 @@ test("详情播放器共用时长格式，兼容无效元数据及长片", () =>
   for (const [seconds, expected] of [[0, "00:00"], [5.772433, "00:05"], [65.9, "01:05"], [3601, "1:00:01"], [NaN, null], [Infinity, null], [-1, null]]) assert.equal(formatDuration(seconds), expected);
 });
 
-test("同一视频模板填充全部项目，正式页只用本体和三个导出帧", () => {
+test("同一视频模板填充全部项目，初始封面对应项目并保留本体和三个导出帧", () => {
   projects.forEach((work, index) => {
     const html = renderVideoDetail(template, work, projects);
     assert.ok(!html.includes("{{"));
     assert.ok(!html.includes("noindex"));
-    assert.ok(!html.includes(" poster="));
+    assert.ok(html.includes(`poster="${work.poster}"`));
     assert.ok(!html.includes("autoplay"));
     assert.ok(html.includes(`<h1 id="film-title">${work.title}</h1>`));
     assert.ok(html.includes(`src="${work.src}"`));
