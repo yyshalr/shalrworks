@@ -1,6 +1,5 @@
 # shalrworks
 
-[![Live Demo](https://img.shields.io/badge/Demo-opus.shalr.asia-111111?style=flat-square)](https://opus.shalr.asia/)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=111111)](https://react.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
