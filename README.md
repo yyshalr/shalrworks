@@ -1,12 +1,12 @@
 # shalrworks 项目说明
 
-> 更新日期：2026-10-29
+> 更新日期：2026-11-02；当前版本：`v1.0.1`
 >
-> 计划主域名：`https://www.shalr.asia/`
+> 正式地址：[https://opus.shalr.asia/](https://opus.shalr.asia/)
 >
 > 项目架构：单个 Vite 工程、按需扩展多页面、统一构建与发布。
 
-本说明是网站设计、开发和部署的项目依据，整合原部署说明书与已确认的页面规划。文件组织以更新后的《文件管理.xmind》为依据，`Material/` 只保存作品 JSON，作品媒体持久存放在 `main/dist/assets/generated-images/` 与 `generated-videos/`。原 `shalr.asia多子目录独立项目部署说明书.pages` 保留作历史参考；后续维护以本文件为准。
+本说明是网站设计、开发和部署的项目依据，整合原部署说明书与已确认的页面规划。文件组织沿用《文件管理.xmind》的约定，`Material/` 只保存作品 JSON，作品媒体持久存放在 `main/dist/assets/generated-images/` 与 `generated-videos/`。导图、许可模板及历史部署资料位于辅助目录 `/Users/yaoyaoshallr/Desktop/shalrjrsh/shalrworks/`，不参与构建与公开发布；当前维护以本文件、[交接说明](新对话交接说明.md)及[部署说明书](部署说明书.md)为准。
 
 ## 1. 项目目标与当前状态
 
@@ -17,15 +17,15 @@ shalrworks 是个人作品展示网站。首页通过连续的长页建立整体
 | 首页 | 已有主页、视频、美术、联系四段内容 | 保留长页与精选展示 |
 | 顶部导航 | 视频、美术分别进入 `/videos/`、`/images/` | 分别进入 `/videos/`、`/images/` |
 | 首页作品 | 视频 Depth Carousel、美术 Bounce Cards 均已接入全部项目，选中作品进入详情 | 点击后直接进入对应项目详情页 |
-| 分类列表 | `/images/`、`/videos/` 均已实现，支持分类筛选、数量与空状态 | 接入正式作品并连接项目详情 |
-| 项目详情 | 两类均按项目 JSON 自动生成；美术已含本地测试项目 | 每个项目拥有稳定、可直接访问的地址 |
+| 分类列表 | `/images/`、`/videos/` 均已实现，支持分类筛选、数量与空状态，已接入全部项目与详情 | 保持目录与详情数据一致 |
+| 项目详情 | 两类均按项目 JSON 自动生成，当前 8 个美术、4 个视频项目均已发布 | 每个项目拥有稳定、可直接访问的地址 |
 | 联系方式 | 已有首页底部区块 | 保留，统一通过 `/#contact` 访问 |
 
 美术列表的页头、筛选和页脚按 `design-previews/shalrworks-images-Contents.svg` 实现，作品区使用 React Bits Masonry。现从 `Material/images/*/project.json` 读取本体并进入自动生成的详情，分类为“全部”与许可中的八类；没有有效项目时显示空状态，不再混用旧首页六张演示图。详情分别引用本体、辅助图形及色板，序号与前后导航按完整列表顺序生成。契约与限制见 [美术自动生成说明](<main/images contents/README.md>)。
 
 视频列表保留现有 Masonry、筛选和布局，现已从 `Material/videos/*/project.json` 自动读取已归档作品，使用封面并链接生成的详情页。时长从视频本体读取；新上传在前，同批名称 A–Z；最新一批在未满 72 小时时显示“最新”，到期自动移除。资料契约、DOCX 导入命令、生成目录和限制见 [视频自动生成说明](<main/videos contents/README.md>)。
 
-首页第二段 Video Works 保留“你可能喜欢这些”，以左侧项目信息和右侧 Depth Carousel 展示全部视频；共用 Contents 封面、排序及详情地址，已移除旧球面菜单、演示数据和播放弹窗。第三段 Photo Works 使用居中的 Bounce Cards；具体交互见第 6 节。导航切页使用轻柔淡出淡入。视频详情模板已按 `design-previews/shalrworks-videos-alpha.svg` 在 `main/Template contents/video Template/` 实现，仅供内部预览；美术详情模板也已按 `shalrworks-images-alpha.svg` 在 `main/Template contents/image Template/` 实现，视频详情已参数化并自动生成测试项目，美术详情也已参数化并接入自动生成，暂无正式素材，网站尚未正式发布。
+首页第二段 Video Works 保留“你可能喜欢这些”，以左侧项目信息和右侧 Depth Carousel 展示全部视频；共用 Contents 封面、排序及详情地址，已移除旧球面菜单、演示数据和播放弹窗。第三段 Photo Works 使用居中的 Bounce Cards；具体交互见第 6 节。导航切页使用轻柔淡出淡入。视频与美术详情模板分别按 `design-previews/shalrworks-videos-alpha.svg`、`shalrworks-images-alpha.svg` 在 `main/Template contents/` 实现，模板本身仅供内部预览，正式详情由 JSON 自动生成。网站已通过 Cloudflare Pages 项目 `shrwrk` 发布；当前共 15 个网站页面，另有独立 `404.html`，合计 16 个 HTML 文件。现有名称带“美术测试”的项目仍属于已发布内容，不因名称擅自移除。
 
 ## 2. 页面结构与访问规则
 
@@ -46,7 +46,7 @@ shalrworks 是个人作品展示网站。首页通过连续的长页建立整体
 
 ### 2.2 导航与作品入口
 
-下图为详情页完成后的目标路径。当前首页视频／美术和两类列表均进入对应项目详情；首页美术区卡片下方“没看够?点我获取更多”进入 `/images/`。
+下图为当前访问路径。首页视频／美术和两类列表均进入对应项目详情；首页美术区卡片下方“没看够?点我获取更多”进入 `/images/`。
 
 ```text
 首页 /
@@ -57,7 +57,7 @@ shalrworks 是个人作品展示网站。首页通过连续的长页建立整体
 └── 美术精选中的作品 → /images/项目名/
 ```
 
-- 首页只需展示精选作品，分类列表承载完整作品目录。
+- 首页与分类列表共用全部项目数据、排序和详情地址。
 - 同一项目只有一个详情页；首页与分类列表链接到同一地址。
 - 点击首页作品直接进入详情，不强制经过分类列表。
 - 所有页面的联系入口均使用 `/#contact`，确保从子页面也能返回首页联系区块。
@@ -83,7 +83,7 @@ shalrworks 是个人作品展示网站。首页通过连续的长页建立整体
 
 当前使用 HTML、CSS、JavaScript、GSAP 和 Vite 7；首页的背景、Photo Works，以及美术和视频列表的 Masonry 按确认需求使用 React / ReactDOM 19.3.1 局部挂载 React Bits 组件。其余页面继续使用原生实现，不引入 React/Vue 路由、微前端或多工程发布机制。旧 Three.js 文件保留在根目录 `src/three.js/`，不再被当前页面引用或打包。
 
-### 3.2 目录组织（含模板目录调整目标）
+### 3.2 目录组织
 
 ```text
 shalrworks/
@@ -97,6 +97,8 @@ shalrworks/
 │   ├── src/                       # 页面业务脚本和样式
 │   ├── tests/                     # 作品数据与目录路径检查
 │   ├── public/assets/             # 字体、图标、图片与视频
+│   ├── public/404.html            # 独立错误页
+│   ├── dist/assets/generated-*/   # 入 Git 的持久作品媒体；不可整体清空 dist
 │   ├── media/                     # 旧首页素材目录，过时占位说明已清理
 │   ├── package.json               # npm 构建依赖与命令
 │   ├── package-lock.json
@@ -114,24 +116,20 @@ shalrworks/
 │   └── videos/                    # 视频项目 JSON
 ├── 部署说明书.md
 ├── README.md                      # 正式项目说明
-├── 本地服务器指令.txt
-├── 文件管理.xmind
-├── 主站(main).xmind
-├── 文件管理逻辑.txt
-└── shalr.asia多子目录独立项目部署说明书.pages  # 历史参考
+└── 新对话交接说明.md
 ```
 
 目录按《文件管理.xmind》组织。根目录 `src/` 存放手动维护的第三方库，`main/src/` 保留页面业务代码；`main/node_modules/` 由 npm 安装构建工具及 React / ReactDOM，不手动修改其中的库文件。
 
 实际模板目录为 `main/Template contents/`。其中 `video Template/` 已按 `shalrworks-videos-alpha.svg` 建立 HTML、播放交互及演示导出帧，复用 `main/src/video-detail.css` 和 `video-detail.js`；`image Template/` 已按 `shalrworks-images-alpha.svg` 建立静态 HTML 与 `main/src/image-detail.css`。两类模板的本地预览、内容填充位置与限制见各自目录 README，模板不加入正式构建入口。
 
-图中的“零散文件”归类包括部署说明、操作指令、XMind 与其他辅助文档；这些文件目前仍直接放在仓库根目录，不表示已经存在名为“零散文件”的文件夹。`Material/images/`、`Material/videos/` 已建立，视频已有归档项目，美术已有视频抽帧测试素材；后续上传内容按第 3.4 节存放。`main/media/` 暂时保留，新增媒体直接交付 dist 持久素材库，Material 只写 JSON。
+图中的“零散文件”是辅助资料归类，不表示存在同名文件夹。当前根目录保留三份主要 Markdown；操作指令、XMind、许可模板及其他管理资料移至前述辅助目录。`Material/images/`、`Material/videos/` 当前分别有 8 份、4 份项目 JSON；后续上传内容按第 3.4 节存放。`main/media/` 暂时保留，新增媒体直接交付 dist 持久素材库，Material 只写 JSON。
 
-当前源码职责见 [main/README.md](main/README.md)，第三方库清单见 [src/README.md](src/README.md)，本地服务器操作见 [本地服务器指令.txt](本地服务器指令.txt)。
+当前源码职责见 [main/README.md](main/README.md)，第三方库清单见 [src/README.md](src/README.md)，本地服务器操作见第 5 节及[本地服务器指令.txt](/Users/yaoyaoshallr/Desktop/shalrjrsh/shalrworks/本地服务器指令.txt)。
 
-### 3.3 后续页面源码与发布路径
+### 3.3 页面源码与发布路径
 
-美术列表与视频列表 HTML 已建立，内部视频与美术详情模板均已实现；两类详情都已接入 JSON 自动生成，美术已包含视频抽帧测试素材，不生成空项目详情。文件按下表组织，项目子目录使用实际项目标识命名。
+美术列表与视频列表 HTML 已建立，内部视频与美术详情模板均已实现；两类详情都已接入 JSON 自动生成并发布，不生成空项目详情。文件按下表组织，项目子目录使用实际项目标识命名。
 
 | 源码位置 | 构建后的目标位置 | 正式地址 |
 | --- | --- | --- |
@@ -140,6 +138,7 @@ shalrworks/
 | `main/.generated/images/项目名/index.html` | `main/dist/images/项目名/index.html` | `/images/项目名/` |
 | `main/videos contents/index.html` | `main/dist/videos/index.html` | `/videos/` |
 | `main/.generated/videos/项目名/index.html` | `main/dist/videos/项目名/index.html` | `/videos/项目名/` |
+| `main/public/404.html` | `main/dist/404.html` | 未知页面的错误响应 |
 | `main/Template contents/image Template/` 内的模板 | 不作为独立页面发布 | 无公开地址 |
 | `main/Template contents/video Template/` 内的模板 | 不作为独立页面发布 | 无公开地址 |
 
@@ -166,7 +165,9 @@ harness 在隔离批次预检并执行交付校验，正式媒体逐一摘要／
 
 `main/public/assets/generated-*` 仅为开发建立指向 dist 媒体的相对符号链接；构建关闭默认整体清空与 public 复制，只清理其他页面及打包资源，保留两个媒体目录。**不得删除整个 dist 或启用 emptyOutDir**；备份／迁移必须保存 Material JSON 和这两个媒体目录。删除项目时将 JSON 项目目录与对应媒体目录一起可恢复地移走，构建不会替你删除素材。
 
-首页专用媒体继续使用现有 public 目录，设计稿仍在 design-previews，第三方库仍在根 src。这里没有新增在线上传或自动发布功能。
+当前 12 份项目 JSON、24 个美术媒体与 20 个视频媒体（共 44 个持久媒体文件）及源代码均已纳入 Git。普通页面与打包构建输出仍由 `.gitignore` 忽略；媒体库是 dist 中明确保留并跟踪的例外，不能因输出目录通常可重建而删除。
+
+首页专用媒体继续使用现有 public 目录，设计稿仍在 design-previews，第三方库仍在根 src。作品入库在本地完成；站点发布由 Cloudflare Pages 的 Git 集成执行。
 
 ## 4. 设计与开发协作
 
@@ -184,7 +185,7 @@ harness 在隔离批次预检并执行交付校验，正式媒体逐一摘要／
 
 ## 5. 本地运行与构建
 
-环境为 macOS，前端开发需要 Node.js 和 npm。当前安装的 Vite 7.3.7 要求 Node.js `^20.19.0 || >=22.12.0`；Python、Java 不属于当前网站的构建依赖。
+环境为 macOS，前端开发需要 Node.js 和 npm。当前安装的 Vite 7.3.7 要求 Node.js `^20.19.0 || >=22.12.0`；生产构建不依赖 Python 或 Java。Node 视频读取器使用 npm 安装的 `ffprobe-static`；DOCX 导入测试需要 Python，并由 Node 测试将包内 ffprobe 加入 PATH，独立运行 Python 视频入库仍需系统提供 `ffprobe`。
 
 以下命令均从仓库根目录执行。
 
@@ -198,7 +199,7 @@ npm run dev
 
 默认访问 `http://127.0.0.1:4173/`，实际地址以终端输出为准。停止前台服务时，在启动它的终端按 `Control + C`。
 
-本次更新时（2026-10-29），本地服务已关闭，`4173` 端口无监听。需要继续预览时再执行上述启动命令。
+启动前先核对当前 `4173` 端口是否已有本工程服务；本次文档更新不启动、停止服务，也不将历史端口状态或 PID 当作当前状态。
 
 如果找不到启动终端，先查端口与进程，再停止已确认属于本工程的服务，不复用历史 PID：
 
@@ -219,10 +220,10 @@ lsof -nP -iTCP:4173 -sTCP:LISTEN
 ```bash
 cd main
 npm run build
-npm run preview
+npm run preview -- --port 4176 --strictPort
 ```
 
-构建产物位于 `main/dist/`。`preview` 用于本地检查构建结果，不作为正式生产服务器；默认同样使用端口 `4173`，运行前先停止占用该端口的开发服务。
+构建产物位于 `main/dist/`。`preview` 用于本地检查构建结果，不作为正式生产服务器；其默认端口也是 `4173`，以上显式使用 `4176`，避免占用现有开发服务。
 
 ### 5.3 多页面构建入口
 
@@ -273,6 +274,8 @@ npm run preview
 
 右侧使用 React Bits Depth Carousel，全部视频按 `virtual:video-catalog` 的 Contents 顺序排列，以真实封面比例显示；切换同步更新左侧资料。点击后层卡片选中，点击当前封面／按 Enter 进入既有详情，保留普通链接与修饰键行为；没有首页直接播放或视频本体预加载。
 
+`v1.0.1` 在首页视频封面中央通过 CSS 叠加静态 SVG 空心播放三角，无脚本回退同样显示。三角仅提示视频内容，不做动画或独立播放按钮，点击仍通过封面原生链接进入详情。视频详情使用原生 `poster` 初始展示对应项目封面，单击播放后显示视频，暂停保留当前帧。
+
 沿用组件拖拽、左右键与指示器，首页不显示左右箭头，关闭自动切换；纵向滚动留给页面，横向滚动切换卡片。减少动态效果时即时切换，系统偏好变化时停止正在进行的移动；无脚本时保留首个项目信息、全部封面与详情链接。窄屏上下排布，不拆分工程或增加依赖。接入在 `main/src/video-works.jsx`，组件来源及本地差异见 `src/react-bits/README.md`。Particles 与 Flux Lines 共享源码及别名仍保留，首页不加载这两种背景。
 
 ### 6.5 首页 Contact
@@ -283,9 +286,9 @@ npm run preview
 
 ### 6.6 美术列表 Masonry
 
-`/images/` 的作品展示使用 React Bits Masonry；页头、筛选、数量、空状态及单页页脚保持原有结构。`main/src/images.js` 继续使用 `works.js` 的六件作品，在 `#images-masonry` 局部挂载，按图片实际比例排布，列宽目标 300px、间距 24px，随容器宽度自动调整列数。当前六图均为 3:4，不通过裁切制造高低差；不同图片比例接入后自然形成瀑布流。
+`/images/` 的作品展示使用 React Bits Masonry；页头、筛选、数量、空状态及单页页脚保持原有结构。`main/src/images.js` 从 `virtual:image-catalog` 读取项目 JSON 派生的全部美术数据，在 `#images-masonry` 局部挂载，按图片实际比例排布，列宽目标 300px、间距 24px，随容器宽度自动调整列数。当前有 8 个美术项目，不通过裁切制造高低差；`works.js` 的旧演示数据不参与当前目录。
 
-保留原版弹簧入场、滚动显现和悬停缩放，标题及类别年份始终显示。关闭拖拽排序与组件内置灯箱，移除原作品预览弹窗及点击拦截，卡片使用当前页跳转的原图链接，待详情页建立后替换目标；分类变化由公共筛选函数通知 Masonry 更新数据，视频列表也通过该回调更新同一 Masonry 组件。禁用脚本时显示 Vite 生成的完整双列/手机单列列表，可直接打开原图；减少动态效果时静态排布。组件来源、本地差异与更新方式见 `src/react-bits/README.md`。
+保留原版弹簧入场、滚动显现和悬停缩放，标题及类别年份始终显示。关闭拖拽排序与组件内置灯箱，移除原作品预览弹窗及点击拦截，卡片使用当前页跳转的项目详情链接；分类变化由公共筛选函数通知 Masonry 更新数据，视频列表也通过该回调更新同一 Masonry 组件。禁用脚本时显示 Vite 生成的完整双列/手机单列列表，保留全部详情链接；减少动态效果时静态排布。组件来源、本地差异与更新方式见 `src/react-bits/README.md`。
 
 ### 6.7 视频列表 Masonry
 
@@ -295,7 +298,9 @@ npm run preview
 
 ## 7. 部署与域名
 
-完整发布流程见 [部署说明书.md](部署说明书.md)。发布输入始终是 `main/dist/` 的完整构建产物；按完整网站版本校验、发布与回退。
+网站已连接私有仓库 [yyshalr/shalrworks](https://github.com/yyshalr/shalrworks)，由 Cloudflare Pages 项目 `shrwrk` 从 `main` 分支自动部署，正式地址为 [opus.shalr.asia](https://opus.shalr.asia/)。当前版本为 `v1.0.1`，仓库已有 `v1.0`、`v1.0.1` 标签与 Release。本文不将 `www.shalr.asia` 或裸域重定向视为已配置。
+
+Pages 根目录设置留空，构建命令为 `npm --prefix main ci && node --test main/tests/*.test.js && npm --prefix main run build`，输出目录为 `main/dist`。完整发布流程见 [部署说明书.md](部署说明书.md)；发布输入始终是完整 `main/dist/`，按整个网站版本校验、发布与回退。文档维护本身不包含提交、推送或部署。
 
 ## 8. 验收与故障排查
 
@@ -317,14 +322,16 @@ git diff --check
 - 首页与列表的同一作品进入同一详情；未展示在首页的作品仍可通过列表访问。
 - 直接粘贴详情 URL、刷新、浏览器前进后退均可使用。
 - 所有正式页面都存在于构建产物中；未知页面与缺失资源正常返回 404。
-- 深层详情页中的图片、字体、视频与脚本无错误路径，视频弹窗等交互若保留则可正常关闭、停止播放。
+- 深层详情页中的图片、字体、视频与脚本无错误路径，视频详情初始封面、单击播放与暂停当前帧行为正常。
 - 桌面和手机端无内容溢出；键盘操作与减少动态效果模式可用。
 - 首页 Bounce Cards 居中，入屏弹入、悬停／键盘展开；首页美术与列表顺序一致，并进入同一详情，窄屏／减少动态效果／无脚本回退可用。
 - Video Works 不再挂载 Particles，Photo Works 不再挂载 Flux Lines；作品展示及详情导航继续正常工作，Contact 的 Gradient Waves 保留。
 - `npm run build` 通过，检查控制台与网络请求。构建通过不等于视觉与交互验收完成。
 - 核对 Git 差异，只交付本次任务涉及的改动，不覆盖其他尚未提交的工作。
 
-以上按对应页面完成后执行；当前尚未接入的正式项目详情不能记为验收通过。本地检查不代表已部署，也不代表所有浏览器与真实设备均已验证。
+以上在涉及对应页面的变更后执行。本地检查不代表已部署，也不代表所有浏览器与真实设备均已验证。
+
+既有 `v1.0.1` 验证记录包括：本地相关 18 项测试与构建通过，4 个视频在媒体请求阻塞时显示封面及单击播放检查通过；Cloudflare 发布流水线成功，线上 4 个视频详情及封面 HTTP 200，其中 1 个详情经 Chrome 播放和无 JavaScript 检查。本次（2026-11-02）仅更新文档，未重跑上述测试、构建或浏览器验收；Safari 与真实设备未复验。这些记录分别说明本地、云端与线上检查范围，不能互相替代。
 
 ### 8.3 常见问题
 
@@ -342,6 +349,6 @@ git diff --check
 
 ## 9. 后续工作边界
 
-美术与视频列表首版已完成。视频与美术详情模板均已完成；两类列表与详情均已接入 JSON 自动生成和开发监听，下一阶段接入用户指定的首页精选，并用正式美术素材验收。当前不创建空详情、不提前实现独立联系页，也不拆分多套工程。
+网站当前开发与上线已完成：两类列表与详情接入 JSON 自动生成和开发监听，首页与目录共用全部作品数据。后续按用户明确指定的内容、页面或发布任务维护，保留现有排版与项目；不创建空详情、不新增独立联系页，也不拆分多套工程。
 
 如果未来某部分确实需要独立技术栈、独立发布或独立回滚，再评估工程拆分，并同步更新本说明中的路径、资源和发布约定。
