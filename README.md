@@ -1,121 +1,69 @@
-# shalrworks
+<div align="center">
 
-[![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=111111)](https://react.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
+# 奇思妙想实验室作品站 · Opus（shalrworks）
 
-**多媒体内容管理与展示系统**——基于单个 Vite 多页面工程构建的视频与美术作品集站点。系统以结构化 `project.json` 与持久化媒体库驱动全站内容，实现首页精选展示、分类目录筛选与独立项目详情页的一体化生成与静态发布。
+**奇思妙想实验室的美术与视频作品集，内置构建时页面生成与本地素材入库工具**
 
-🌐 **在线演示**：[https://opus.shalr.asia](https://opus.shalr.asia/)
+以 `project.json` 作为单一数据源，通过 Vite 多页面构建自动生成首页、瀑布流作品目录与详情页，支持视频时长探测、分类筛选与低摩擦静态部署。
+
+<p>
+  <a href="./LICENSE"><img src="https://assets.shalr.asia/badges/mit.svg" alt="License: MIT" height="44"></a>
+  <img src="https://assets.shalr.asia/badges/badge.svg?label=STATUS&value=Live&color=mint" alt="Status: Live" height="44">
+  <img src="https://assets.shalr.asia/badges/react.svg" alt="Framework: React" height="44">
+  <img src="https://assets.shalr.asia/badges/badge.svg?label=VERSION&value=v1.0.1&color=lavender" alt="Version: v1.0.1" height="44">
+</p>
+
+<p>
+  简体中文 · <a href="./README.en.md">English</a>
+</p>
+
+<p>
+  <a href="#效果展示">效果展示</a> ·
+  <a href="#核心特性">核心特性</a> ·
+  <a href="#页面路由">页面路由</a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#兼容性与已知限制">兼容性与已知限制</a> ·
+  <a href="#开源许可证">许可证</a>
+</p>
+
+<p>
+  在线访问：<a href="https://opus.shalr.asia">https://opus.shalr.asia</a>
+</p>
+
+</div>
 
 ---
 
-## 功能特性
+## 效果展示
 
-- **单源数据与内容复用**
-  - 所有美术与视频作品的元数据统一维护在 `Material/` 目录下的 `project.json` 中，通过 Vite 虚拟模块（`virtual:image-catalog` / `virtual:video-catalog`）向首页与分类页分发同一份排序与链接数据。
-  - 同一项目仅维护唯一且稳定的 URL（`/images/<id>/` 或 `/videos/<id>/`），首页与目录共用同一详情入口，避免多处维护不一致。
-- **分类展示与渐进交互**
-  - **首页（`/`）**：集成 Video Works（Depth Carousel）、Photo Works（Bounce Cards）与 Contact（Gradient Waves）等交互组件，并支持浏览器原生跨文档淡入淡出转场。
-  - **分类目录（`/images/`、`/videos/`）**：基于 Masonry 瀑布流按原图与封面真实比例自适应排布，支持多类别筛选、作品计数与空状态展示；视频目录自动探测本体时长并在 72 小时内为新批次标记「最新」。
-  - **渐进增强与无障碍回退**：针对窄屏、`prefers-reduced-motion`（减少动态效果）与禁用脚本环境保留完整静态网格与原生跳转链接。
-- **模板驱动的详情页自动生成**
-  - 美术与视频分别维护共享详情模板（`main/Template contents/`），在开发启动与生产构建时自动校验字段与媒体引用、填充模板并生成独立详情页，自动计算全局序号与上一篇 / 下一篇导航。
-  - 开发模式下监听 `Material/` 内 `project.json` 的新增、修改与删除，自动重新扫描并刷新页面。
-- **持久化媒体库与轻量构建**
-  - 第三方交互组件与动画库集中托管于根目录 `src/`，由 Vite 映射按需打包，不依赖外部 CDN。
-  - 作品媒体持久存储于 `main/dist/assets/generated-*`，构建脚本仅清理与重建 HTML 及打包资源，不重复复制或清空媒体资产。
+<p align="center">
+  <img src="./design-previews/shalrworks-main-demo.png" alt="Opus 作品站首页界面预览" width="100%">
+</p>
+
+> 上图为首页双区块界面预览（视频区与美术区）；更多目录与详情模板设计稿可查看 [`design-previews/`](./design-previews/)。
 
 ---
 
-## 项目架构
+## 核心特性
 
-### 引用逻辑
+- **单一数据源驱动多页生成**：美术与视频条目统一由 `Material/` 下的 `project.json` 与持久媒体库管理，Vite 构建时通过虚拟模块与共享 HTML 模板自动生成全部页面。
+- **美术与视频双展示流**：
+  - 美术详情页完整呈现主图、简介与意境、辅助图形、色板、项目资料及相邻作品切换。
+  - 视频详情页集成带封面的原生视频播放器、增强播放控件、三张关键导出帧、自动探测的时长信息及相邻作品导航。
+- **轻量局部交互**：在静态多页骨架上局部挂载 React 19、GSAP 与 React Bits 动效，兼顾首屏速度与细腻过渡；目录页支持分类筛选、作品计数与 72 小时「最新」标记。
+- **本地视频入库辅助**：提供基于 Python 3 与 `ffprobe` 的命令行入库脚本，用于将新视频作品规范写入持久媒体库与 `project.json`。
 
-站点采用**单一 Vite 多页面工程**管理首页、分类列表与自动生成的详情页，页面跳转与数据引用链路如下：
+---
 
-```mermaid
-flowchart LR
-    subgraph Data["内容与资源层"]
-        JSON["Material/{images,videos}/<br/>*/project.json"]
-        MEDIA["main/dist/assets/<br/>generated-{images,videos}/&lt;id&gt;/"]
-        LIB["src/<br/>GSAP · React Bits · morphicons"]
-        TPL["main/Template contents/<br/>美术 / 视频共享模板"]
-    end
+## 页面路由
 
-    subgraph Build["Vite 构建与生成层 (main/)"]
-        GEN["scripts/{image,video}-projects.js<br/>校验 · 探测媒体 · 填充模板"]
-        VMOD["虚拟模块<br/>virtual:*-catalog"]
-        HTML["main/.generated/<br/>自动生成详情 HTML"]
-    end
-
-    subgraph Pages["站点页面与访问路径"]
-        HOME["首页 /<br/>Video Works · Photo Works · Contact (/#contact)"]
-        LIST["分类目录<br/>/images/ · /videos/"]
-        DETAIL["项目详情<br/>/images/&lt;id&gt;/ · /videos/&lt;id&gt;/"]
-    end
-
-    JSON --> GEN
-    MEDIA --> GEN
-    TPL --> GEN
-    GEN --> VMOD
-    GEN --> HTML
-    LIB --> HOME
-    LIB --> LIST
-    VMOD --> HOME
-    VMOD --> LIST
-    HTML --> DETAIL
-    HOME --> LIST
-    HOME --> DETAIL
-    LIST --> DETAIL
-```
-
-| 路由地址 | 页面职责 | 源码 / 生成位置 |
-| --- | --- | --- |
-| `/` | 首页主视觉、视频与美术精选、联系区块（`/#contact`） | `main/index.html` |
-| `/images/` | 美术作品分类目录 | `main/images contents/index.html` |
-| `/videos/` | 视频作品分类目录 | `main/videos contents/index.html` |
-| `/images/<id>/` | 美术项目独立详情页（含本体、辅助图形与色板） | `main/.generated/images/<id>/index.html` |
-| `/videos/<id>/` | 视频项目独立详情页（含播放器、封面与导出帧） | `main/.generated/videos/<id>/index.html` |
-
-### 目录结构
-
-```text
-shalrworks/
-├── main/                           # 主工程（单一 Vite 多页面应用）
-│   ├── index.html                  # 首页入口
-│   ├── images contents/            # 美术目录源码（构建映射为 /images/）
-│   ├── videos contents/            # 视频目录源码（构建映射为 /videos/）
-│   ├── Template contents/          # 共享详情页模板（内部预览，不直接公开）
-│   │   ├── image Template/         # 美术详情模板
-│   │   └── video Template/         # 视频详情模板
-│   ├── scripts/                    # JSON 校验、媒体探测、模板生成与构建清理脚本
-│   ├── src/                        # 页面业务脚本、组件挂载与样式
-│   ├── public/assets/              # 首页静态资源、自托管字体与开发期媒体符号链接
-│   ├── dist/                       # 构建输出目录（含持久化媒体库 assets/generated-*）
-│   ├── tests/                      # 数据同步、媒体校验与构建映射测试
-│   ├── package.json                # 依赖与 npm 脚本
-│   └── vite.config.js              # 多页面入口、虚拟模块与路径映射配置
-├── Material/                       # 作品元数据仓库（按分类存放 project.json）
-│   ├── images/                     # 美术项目 JSON
-│   └── videos/                     # 视频项目 JSON
-├── src/                            # 手动维护的共享第三方库（GSAP、React Bits、morphicons 等）
-├── design-previews/                # 页面视觉设计稿与参考素材（SVG / PNG / AI）
-├── 主站.xmind                      # 站点页面结构与导航逻辑导图
-├── 文件管理逻辑.xmind              # 目录组织、媒体存储与入库流程导图
-├── 本机服务器指令.md               # 本机开发与预览服务器操作文档
-├── LICENSE                         # MIT 开源许可证
-└── README.md
-```
-
-### XMind 架构源文件
-
-仓库根目录保留两份 XMind 源文件，记录了站点的页面信息架构与文件流转约定：
-
-| 文件 | 说明 |
+| 路径 | 页面说明 |
 | --- | --- |
-| [`主站.xmind`](./主站.xmind) | 主站页面层级、导航栏关系与首页/目录/详情跳转逻辑 |
-| [`文件管理逻辑.xmind`](./文件管理逻辑.xmind) | 工程目录职责、持久化媒体库规则，以及作品入库与删除流程 |
+| `/` | 首页：主视觉视频、视频封面轮播、美术作品卡片与联系区 |
+| `/images/` | 美术作品瀑布流目录、分类筛选与作品计数 |
+| `/videos/` | 视频作品瀑布流目录、时长显示、分类筛选与最新标记 |
+| `/images/<id>/` | 美术作品详情页（主图、色板、辅助图形、说明与上下篇导航） |
+| `/videos/<id>/` | 视频作品详情页（视频播放、增强控件、导出帧与上下篇导航） |
 
 ---
 
@@ -123,48 +71,91 @@ shalrworks/
 
 ### 环境要求
 
-- [Node.js](https://nodejs.org/) `^20.19.0` 或 `>=22.12.0`（Vite 7 要求）
-- `npm`
+- **Node.js**：`^20.19.0 || >=22.12.0`（Vite 7 构建环境要求）
+- **Python 3**：运行完整自动化测试或执行视频 DOCX 入库脚本时需要
 
-### 1. 安装依赖
-
-```bash
-cd main
-npm ci
-```
-
-### 2. 启动开发服务
+### 安装、开发与构建（在仓库根目录执行）
 
 ```bash
-npm run dev
-```
+# 安装锁定依赖
+npm --prefix main ci
 
-启动后默认访问 `http://127.0.0.1:4173/`（实际地址以终端输出为准）。详细的本机启动、端口排查与停止操作见 [`本机服务器指令.md`](./本机服务器指令.md)。
+# 启动本地开发服务（默认 http://127.0.0.1:4173/）
+npm --prefix main run dev
 
-### 3. 构建与本地预览
+# 生产构建（输出至 main/dist/）
+npm --prefix main run build
 
-```bash
-npm run build
-npm run preview -- --port 4176
-```
+# 预览生产构建产物
+npm --prefix main run preview -- --port 4176 --strictPort
 
-生产产物输出至 `main/dist/`，可直接部署至 Cloudflare Pages 等静态托管平台。
-
-如需运行自动化测试（检查数据同步、媒体引用与构建输出），可在仓库根目录执行：
-
-```bash
+# 运行自动化测试（含 Python DOCX 入库测试）
 node --test main/tests/*.test.js
 ```
 
-> [!IMPORTANT]
-> `main/dist/assets/generated-images/` 与 `main/dist/assets/generated-videos/` 为项目的持久化媒体库。`vite.config.js` 已配置 `emptyOutDir: false` 以在构建时保护这两个目录，请勿手动删除整个 `main/dist/` 目录。
+### 视频入库命令（维护内容时使用）
+
+```bash
+npm --prefix main run import:videos -- "<上传素材目录>"
+```
+
+> **重要提醒**：`main/dist/assets/generated-images/` 与 `main/dist/assets/generated-videos/` 为 Git 跟踪的**持久作品媒体库**。项目构建脚本通过 `emptyOutDir: false` 自动保留这两处目录并重建其余输出；**切勿手动整目录删除 `main/dist/`**，否则会丢失构建所需的作品媒体文件。
+
+### 静态部署（Cloudflare Pages）
+
+| 配置项 | 值 |
+| --- | --- |
+| **Production branch** | `main` |
+| **Build command** | `npm --prefix main ci && node --test main/tests/*.test.js && npm --prefix main run build` |
+| **Build output directory** | `main/dist` |
+| **Custom domain** | `opus.shalr.asia` |
+
+> 当前主线沿用工程版本 `1.0.1`（包含 `v1.0.1` 标签之后的文档、许可与首页视觉更新）。
 
 ---
 
-## 许可证
+## 目录结构
 
-本项目原创源码及设计资源采用 [MIT License](./LICENSE) 授权。
+```text
+shalrworks/
+├── main/
+│   ├── vite.config.js          # 多页面构建与虚拟模块数据生成配置
+│   ├── package.json            # 构建、预览与视频入库脚本
+│   ├── scripts/                # 资源清理与构建辅助脚本
+│   ├── tests/                  # Node 与 Python 自动化测试
+│   └── dist/                   # 构建输出（含持久媒体库 generated-images / generated-videos）
+├── Material/                   # 作品数据源（project.json 与文案素材）
+├── src/                        # 仓内维护的动效与第三方组件源码
+├── design-previews/            # 首页、目录与详情页界面设计稿
+└── LICENSE
+```
 
-项目中引用的第三方组件库与字体素材遵循其各自的原始许可证，详见 [`src/README.md`](./src/README.md) 与 [`main/public/assets/fonts/README.md`](./main/public/assets/fonts/README.md)。
+---
 
-第三方素材及依赖遵循其各自的原始许可证。
+## 兼容性与已知限制
+
+- **操作系统与检出限制**：页面构建会创建符号链接，且部分历史作品目录名包含 `|` 字符，在普通 Windows 文件系统下检出或构建可能受限；Apple Silicon 环境下随包提供的 `ffprobe-static` 为 x86_64 二进制，需系统具备运行该架构二进制的能力（或自行在 `PATH` 中提供 `ffprobe`）。
+- **浏览器支持与降级**：作品卡片、页面链接与原生视频控件具备静态回退能力；分类筛选与「最新」标签依赖 JavaScript；联系区背景波纹依赖 WebGL 2；跨页转场依赖现代浏览器支持。
+- **部署路径与单文件体积**：Vite `base` 固定为站点根路径 `/`，不支持挂载至子目录部署；所有公开静态资源与持久媒体均控制在 Cloudflare Pages 单文件 25 MiB 上限以内。
+
+---
+
+## 开源许可证
+
+- **原创源码与设计资源**：本项目原创代码与设计资源采用 [MIT License](./LICENSE) 开源（`Copyright (c) 2026 shalr_jrsh`）。
+- **第三方库、字体与作品素材**：
+  - React Bits 组件遵循 **MIT + Commons Clause**（见 [`src/react-bits/LICENSE.md`](./src/react-bits/LICENSE.md)）。
+  - GSAP 遵循 **GSAP Standard License**；morphicons 与仓内保留的 Three.js 源码遵循 **MIT**。
+  - 思源黑体遵循 **SIL OFL 1.1**（见 [`main/public/assets/fonts/README.md`](./main/public/assets/fonts/README.md)）。
+  - 收录的美术图片、视频及其中引用的外部素材，授权范围以各作品各自许可为准。
+
+---
+
+## 关于奇思妙想实验室
+
+本项目为 **奇思妙想实验室（shalr's little laboratory）** 作品站：
+
+- 实验室主站：[https://www.shalr.asia](https://www.shalr.asia)
+- 作品站（opus）：[https://opus.shalr.asia](https://opus.shalr.asia)
+- 事故站（error）：[https://error.shalr.asia](https://error.shalr.asia)
+- 猫猫徽章服务：[https://assets.shalr.asia](https://assets.shalr.asia)
